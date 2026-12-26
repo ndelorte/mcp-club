@@ -1,9 +1,20 @@
 import * as z from "zod";
+import { leerMarcador } from "../dominio/marcador.ts";
 
 /** Forma de los datos del club. Los turnos no tienen teléfono, precio ni pagos a propósito. */
 const fecha = z.iso.date();
 const hora = z.string().regex(/^([01]\d|2[0-3]):(00|30)$/);
-const marcador = z.string().regex(/^\d-\d \d-\d( \d-\d)?$/);
+const marcador = z
+  .string()
+  .regex(/^\d-\d \d-\d( \d-\d)?$/)
+  .refine((m) => {
+    try {
+      leerMarcador(m);
+      return true;
+    } catch {
+      return false;
+    }
+  }, "marcador sin un ganador al mejor de tres sets");
 const categoria = { id: z.string(), nombre: z.string() };
 
 export const TIPOS_TURNO = [

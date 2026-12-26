@@ -83,8 +83,9 @@ describe("canchas_libres", () => {
 
   it("recorta la franja al horario del club", async () => {
     const { llamar } = await conectar();
-    const r = await llamar("canchas_libres", { fecha: "2027-03-28", desde: "18:00" });
-    expect(r.datos).toMatchObject({ dia: "domingo", franja: { desde: "18:00", hasta: "20:00" } });
+    const pedido = { fecha: "2027-03-28", desde: "06:00", hasta: "23:00" };
+    const r = await llamar("canchas_libres", pedido);
+    expect(r.datos).toMatchObject({ dia: "domingo", franja: { desde: "08:00", hasta: "20:00" } });
   });
 
   it("un turno liberado o cancelado no ocupa la cancha, y uno fuera de servicio sí", async () => {
@@ -150,6 +151,27 @@ describe("canchas_libres", () => {
 });
 
 describe("turnos_del_dia", () => {
+  it("muestra todos los turnos confirmados y ninguno liberado o cancelado", async () => {
+    const { llamar } = await conectar();
+    for (const fecha of ["2027-03-01", "2027-03-22", "2027-04-04"]) {
+      const delDia = datos.turnos.filter((t) => t.fecha === fecha);
+      const confirmados = delDia.filter((t) => t.estado === "confirmado").map((t) => t.id);
+      const r = await llamar("turnos_del_dia", { fecha });
+      const { turnos } = r.datos as { turnos: { id: string }[] };
+      expect(turnos.map((t) => t.id).sort()).toEqual(confirmados.sort());
+    }
+    expect(datos.turnos.some((t) => t.fecha === "2027-03-22" && t.estado !== "confirmado")).toBe(
+      true,
+    );
+  });
+
+  it.each(["2027-02-28", "2027-04-05"])("para el %s avisa que no hay datos", async (fecha) => {
+    const { llamar } = await conectar();
+    const r = await llamar("turnos_del_dia", { fecha });
+    expect(r.error).toBe(true);
+    expect(r.texto).toMatch(/No hay turnos cargados/);
+  });
+
   it("filtra por cancha y tipo", async () => {
     const { llamar } = await conectar();
     const r = await llamar("turnos_del_dia", { fecha: "2027-03-27", cancha: 1, tipo: "liga" });
@@ -208,6 +230,18 @@ describe("competencias", () => {
     expect(await series()).toHaveLength(15);
   });
 
+  it("el ganador de cada serie es el que ganó más partidos", async () => {
+    const { llamar } = await conectar();
+    const r = await llamar("fixture", { categoria: "Damas A", estado: "jugadas" });
+    const { series } = r.datos as {
+      series: { local: string; visitante: string; resultado: string; ganador: string }[];
+    };
+    for (const s of series) {
+      const [local = 0, visitante = 0] = s.resultado.split("-").map(Number);
+      expect(s.ganador).toBe(local > visitante ? s.local : s.visitante);
+    }
+  });
+
   it("la tabla coincide con los ganadores que muestra el fixture", async () => {
     const { llamar } = await conectar();
     const tabla = await llamar("tabla_posiciones", { categoria: "Damas A" });
@@ -221,7 +255,9 @@ describe("competencias", () => {
   it("los resultados de un jugador suman lo que dice el resumen", async () => {
     const { llamar } = await conectar();
     const r = await llamar("resultados_jugador", { jugador: "bruno ceibo" });
-    const { partidos, ...resumen } = r.datos as { partidos: { gano: boolean }[] };
+    const { partidos, ...resumen } = r.datos as {
+      partidos: { gano: boolean; fecha: string; companero: string | null }[];
+    };
     expect(resumen).toEqual({
       jugador: "Bruno Ceibo",
       equipos: [{ equipo: "Volea", categoria: "Caballeros A" }],
@@ -230,6 +266,9 @@ describe("competencias", () => {
       perdidos: 3,
     });
     expect(partidos.filter((p) => p.gano)).toHaveLength(4);
+    const fechas = partidos.map((p) => p.fecha);
+    expect(fechas).toEqual(fechas.toSorted().reverse());
+    expect(partidos.map((p) => p.companero).filter(Boolean)).toEqual(["Benicio Quebracho"]);
   });
 
   it("el ranking respeta el límite e informa el total", async () => {
@@ -256,6 +295,17 @@ describe("competencias", () => {
     expect(r.error).toBe(true);
     expect(r.texto).toMatch(mensaje);
   });
+});
+
+it("si la fuente trae datos con otra forma, también queda registrado y no se filtra", async () => {
+  const registro = vi.spyOn(console, "error").mockImplementation(() => undefined);
+  const { llamar } = await conectar({
+    ...ejemplo,
+    club: () => Promise.resolve({ ...datos.club, actualizadoAl: new Date() as unknown as string }),
+  });
+  const r = await llamar("ranking", { categoria: "Damas Primera" });
+  expect(r.texto).toBe("Error interno al consultar los datos del club.");
+  expect(registro).toHaveBeenCalledOnce();
 });
 
 it("una falla interna no muestra detalles al modelo", async () => {

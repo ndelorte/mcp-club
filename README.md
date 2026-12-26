@@ -103,7 +103,7 @@ tests/              dominio, datos, herramientas con un cliente MCP y proceso re
 ## Tests
 
 ```bash
-npm test             # 59 tests con Vitest
+npm test             # 71 tests con Vitest
 npm run lint         # ESLint y Prettier
 npm run typecheck    # TypeScript estricto
 ```
@@ -115,7 +115,8 @@ El CI corre las tres cosas en Node 22 y 24.
 - **Los datos son de ejemplo y de un período fijo.** No hay conexión con un sistema real ni actualización.
 - **Corre en la computadora de quien lo usa**, por stdio. No hay acceso remoto, usuarios ni permisos.
 - **Los turnos muestran el nombre del titular.** Con nombres inventados no hay problema; con datos reales habría que decidir quién puede verlos.
-- **El reglamento está simplificado.** No hay playoffs, repechaje ni cuadros de otro tamaño que ocho jugadores. Si dos equipos empatan en todo, el orden es alfabético, no deportivo.
+- **El reglamento está simplificado.** Las series son de un single y dos dobles (en el club son tres dobles). No hay playoffs, repechaje ni cuadros de otro tamaño que ocho jugadores. Tampoco se aplica el desempate por enfrentamiento directo: si dos equipos empatan en todo lo demás, el orden es alfabético.
+- **Los turnos sueltos se generan al azar.** Algún jugador inventado aparece en dos canchas a la misma hora.
 - **El asistente puede equivocarse igual.** El servidor entrega datos correctos, pero la respuesta la redacta el modelo. En la segunda respuesta de arriba, por ejemplo, dice que el hueco termina a las 22 porque consultó solo hasta esa hora: la cancha sigue libre hasta las 23.
 
 ## Qué aprendí

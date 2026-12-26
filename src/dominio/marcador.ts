@@ -10,6 +10,9 @@ export interface Resultado {
 export function leerMarcador(marcador: string): Resultado {
   const r = { setsLocal: 0, setsVisitante: 0, gamesLocal: 0, gamesVisitante: 0 };
   for (const set of marcador.split(" ")) {
+    if (Math.max(r.setsLocal, r.setsVisitante) === 2) {
+      throw new Error(`Marcador con un set de más: ${marcador}`);
+    }
     const [local, visitante] = set.split("-").map(Number);
     if (local === undefined || visitante === undefined || local === visitante) {
       throw new Error(`Marcador inválido: ${marcador}`);
@@ -19,7 +22,7 @@ export function leerMarcador(marcador: string): Resultado {
     if (local > visitante) r.setsLocal++;
     else r.setsVisitante++;
   }
-  if (Math.max(r.setsLocal, r.setsVisitante) !== 2 || r.setsLocal === r.setsVisitante) {
+  if (Math.max(r.setsLocal, r.setsVisitante) !== 2) {
     throw new Error(`Marcador sin ganador al mejor de tres sets: ${marcador}`);
   }
   return { ...r, ganaLocal: r.setsLocal > r.setsVisitante };

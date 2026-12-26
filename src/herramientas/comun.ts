@@ -31,7 +31,8 @@ export function registrar<E extends z.ZodObject, S extends z.ZodObject>(
 ) {
   const ejecutar = async (entrada: z.output<E>) => {
     try {
-      return { structuredContent: await consultar(entrada) };
+      // Se valida acá, y no solo en el SDK, para que una falla de la fuente también quede registrada.
+      return { structuredContent: config.outputSchema.parse(await consultar(entrada)) };
     } catch (error) {
       const esperable = error instanceof ErrorConsulta;
       if (!esperable) console.error(error);

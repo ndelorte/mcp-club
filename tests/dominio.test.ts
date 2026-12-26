@@ -55,6 +55,11 @@ describe("huecos libres", () => {
     expect(huecosLibres(ocupados, franja, 60)).toEqual([{ desde: h("19:00"), hasta: h("21:00") }]);
   });
 
+  it("un turno posterior a la franja no estira el hueco", () => {
+    const ocupados = [{ desde: h("22:30"), hasta: h("23:00") }];
+    expect(huecosLibres(ocupados, franja, 60)).toEqual([franja]);
+  });
+
   it("ignora los turnos que están enteros fuera de la franja", () => {
     const ocupados = [
       { desde: h("10:00"), hasta: h("11:00") },
@@ -79,9 +84,12 @@ describe("marcador", () => {
     expect(invertirMarcador("6-4 3-6 7-6")).toBe("4-6 6-3 6-7");
   });
 
-  it.each(["6-4", "6-4 4-6", "6-6 6-4"])("rechaza %s, que no define un ganador", (marcador) => {
-    expect(() => leerMarcador(marcador)).toThrow();
-  });
+  it.each(["6-4", "6-4 4-6", "6-6 6-4", "6-4 6-4 3-6"])(
+    "rechaza %s, que no puede ser un final",
+    (marcador) => {
+      expect(() => leerMarcador(marcador)).toThrow();
+    },
+  );
 });
 
 describe("búsqueda", () => {
@@ -90,6 +98,11 @@ describe("búsqueda", () => {
   it("ignora mayúsculas y acentos, y acepta el nombre incompleto o desordenado", () => {
     expect(buscarJugador(jugadores, "INES").nombre).toBe("Inés Tero");
     expect(buscarJugador(jugadores, "tero ramiro").nombre).toBe("Ramiro Tero");
+  });
+
+  it("una coincidencia exacta gana aunque otro nombre empiece igual", () => {
+    const parecidos = [{ nombre: "Ana Teros" }, { nombre: "Ana Tero" }];
+    expect(buscarJugador(parecidos, "ana tero").nombre).toBe("Ana Tero");
   });
 
   it("si hay varios, los nombra para que se pueda elegir", () => {
@@ -154,24 +167,24 @@ describe("tabla de posiciones", () => {
     ]);
   });
 
-  it("a igual cantidad de puntos, desempata por diferencia de partidos", () => {
-    const ganada = (id: string, l: string, v: string, tercero: string): Serie => ({
-      ...serie(id, l, v),
+  // En cada caso B queda arriba por el criterio probado, y A lo estaría por los que siguen.
+  it.each([
+    [
+      "partidos",
+      ["6-0 6-0", "6-0 6-0", "6-0 6-7 6-7"],
+      ["7-6 0-6 7-6", "7-6 0-6 7-6", "7-6 0-6 7-6"],
+    ],
+    ["sets", ["6-0 6-0", "6-0 6-0", "6-7 6-7"], ["7-6 7-6", "7-6 7-6", "0-6 7-6 0-6"]],
+    ["games", ["6-4 6-4", "6-4 6-4", "6-4 6-4"], ["6-3 6-4", "6-4 6-4", "6-4 6-4"]],
+  ])("a igual cantidad de puntos, desempata por diferencia de %s", (_, deA, deB) => {
+    const ganada = (id: string, local: string, marcadores: string[]): Serie => ({
+      ...serie(id, local, "C"),
       estado: "jugada",
-      partidos: [partido("6-4 6-4"), partido("6-4 6-4"), partido(tercero)],
+      partidos: marcadores.map(partido),
     });
-    const tabla = calcularTabla(
-      categoria([
-        ganada("1", "A", "B", "4-6 4-6"),
-        ganada("2", "B", "C", "6-4 6-4"),
-        ganada("3", "C", "A", "4-6 4-6"),
-      ]),
-    );
-    expect(tabla.map((f) => [f.equipo, f.puntos, f.difPartidos])).toEqual([
-      ["Equipo B", 3, 2],
-      ["Equipo A", 3, 0],
-      ["Equipo C", 3, -2],
-    ]);
+    const tabla = calcularTabla(categoria([ganada("1", "A", deA), ganada("2", "B", deB)]));
+    expect(tabla.map((f) => f.equipo)).toEqual(["Equipo B", "Equipo A", "Equipo C"]);
+    expect(tabla[0]?.puntos).toBe(tabla[1]?.puntos);
   });
 });
 
@@ -209,6 +222,43 @@ describe("circuito", () => {
       ["Jugador C", 1300, 1, 0],
       ["Jugador B", 800, 1, 0],
       ["Jugador D", 800, 1, 0],
+    ]);
+  });
+
+  it("a igual cantidad de puntos y torneos, queda arriba quien ganó más", () => {
+    const pierde = (torneo: string, ronda: "cuartos" | "semifinal", id: string) => ({
+      ...cruce(torneo, "semifinal", "B", id),
+      ronda,
+    });
+    const partidos = [
+      cruce("n", "final", "D", "B"),
+      pierde("n2", "cuartos", "D"),
+      pierde("n3", "cuartos", "D"),
+      pierde("gs", "semifinal", "A"),
+      pierde("n", "semifinal", "A"),
+      pierde("n2", "cuartos", "A"),
+    ];
+    const torneos = [
+      ...circuito.torneos,
+      { id: "n2", nombre: "Otro", tipo: "normal" as const },
+      { id: "n3", nombre: "Otro más", tipo: "normal" as const },
+    ];
+    const ranking = calcularRanking({ ...circuito, torneos, partidos }, "x", jugadores);
+    expect(ranking.slice(0, 2).map((f) => [f.jugador, f.puntos, f.torneosGanados])).toEqual([
+      ["Jugador D", 1400, 1],
+      ["Jugador A", 1400, 0],
+    ]);
+  });
+
+  it("los cuartos valen el doble en un Grand Slam", () => {
+    const partidos = ["gs", "n"].map((torneo) => ({
+      ...cruce(torneo, "semifinal", "B", torneo === "gs" ? "A" : "C"),
+      ronda: "cuartos" as const,
+    }));
+    const ranking = calcularRanking({ ...circuito, partidos }, "x", jugadores);
+    expect(ranking.map((f) => [f.jugador, f.puntos])).toEqual([
+      ["Jugador A", 400],
+      ["Jugador C", 200],
     ]);
   });
 
