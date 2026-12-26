@@ -103,7 +103,7 @@ tests/              dominio, datos, herramientas con un cliente MCP y proceso re
 ## Tests
 
 ```bash
-npm test             # 71 tests con Vitest
+npm test             # 72 tests con Vitest
 npm run lint         # ESLint y Prettier
 npm run typecheck    # TypeScript estricto
 ```
