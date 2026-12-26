@@ -6,11 +6,11 @@
 
 La cancha 2 está libre de 20:00 a 22:00. Los inicios correctos son 20:00 y 20:30.
 
-| Formato del hueco                                               | Respuestas que nombran un inicio a las 21:00 |
-| --------------------------------------------------------------- | -------------------------------------------- |
-| `{ desde, hasta }`                                              | no se midió; pasó en una de las pruebas      |
-| `{ desde, hasta, ultimoInicio: "20:30" }`                       | 5 de 8                                       |
-| `{ desde, hasta, inicios: ["20:00", "20:30"] }` (el que se usa) | 0 de 8                                       |
+| Formato del hueco                                               | Respuestas que nombran un inicio a las 21:00             |
+| --------------------------------------------------------------- | -------------------------------------------------------- |
+| `{ desde, hasta }`                                              | no se midió; pasó en la primera prueba, que no se guardó |
+| `{ desde, hasta, ultimoInicio: "20:30" }`                       | 5 de 8                                                   |
+| `{ desde, hasta, inicios: ["20:00", "20:30"] }` (el que se usa) | 0 de 8                                                   |
 
 En las cinco respuestas con error, el modelo se corrigió más adelante en el mismo texto. Igual queda una respuesta confusa para quien pregunta.
 

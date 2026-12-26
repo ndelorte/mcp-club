@@ -116,7 +116,7 @@ El CI corre las tres cosas en Node 22 y 24.
 - **Corre en la computadora de quien lo usa**, por stdio. No hay acceso remoto, usuarios ni permisos.
 - **Los turnos muestran el nombre del titular.** Con nombres inventados no hay problema; con datos reales habría que decidir quién puede verlos.
 - **El reglamento está simplificado.** No hay playoffs, repechaje ni cuadros de otro tamaño que ocho jugadores. Si dos equipos empatan en todo, el orden es alfabético, no deportivo.
-- **El asistente puede equivocarse igual.** El servidor entrega datos correctos, pero la respuesta la redacta el modelo. En las pruebas, por ejemplo, llegó a decir que dos series no entraban un domingo en el que sí entraban.
+- **El asistente puede equivocarse igual.** El servidor entrega datos correctos, pero la respuesta la redacta el modelo. En la segunda respuesta de arriba, por ejemplo, dice que el hueco termina a las 22 porque consultó solo hasta esa hora: la cancha sigue libre hasta las 23.
 
 ## Qué aprendí
 
