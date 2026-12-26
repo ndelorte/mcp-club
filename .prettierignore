@@ -1,0 +1,5 @@
+datos/
+package-lock.json
+.claude/
+# Respuestas copiadas tal cual
+docs/prueba-claude-code.md
