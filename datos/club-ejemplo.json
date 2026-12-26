@@ -1,0 +1,2245 @@
+{
+  "club": {
+    "nombre": "Club Ejemplo",
+    "canchas": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "horarios": [
+      {
+        "dia": 0,
+        "abre": "08:00",
+        "cierra": "20:00"
+      },
+      {
+        "dia": 1,
+        "abre": "08:00",
+        "cierra": "23:00"
+      },
+      {
+        "dia": 2,
+        "abre": "08:00",
+        "cierra": "23:00"
+      },
+      {
+        "dia": 3,
+        "abre": "08:00",
+        "cierra": "23:00"
+      },
+      {
+        "dia": 4,
+        "abre": "08:00",
+        "cierra": "23:00"
+      },
+      {
+        "dia": 5,
+        "abre": "08:00",
+        "cierra": "23:00"
+      },
+      {
+        "dia": 6,
+        "abre": "08:00",
+        "cierra": "20:00"
+      }
+    ],
+    "turnosDesde": "2027-03-01",
+    "turnosHasta": "2027-04-04",
+    "actualizadoAl": "2027-03-22"
+  },
+  "jugadores": [
+    {"id":"J01","nombre":"Adrián Lapacho"},
+    {"id":"J02","nombre":"Bruno Ceibo"},
+    {"id":"J03","nombre":"Ciro Ombú"},
+    {"id":"J04","nombre":"Dante Hornero"},
+    {"id":"J05","nombre":"Elías Quebracho"},
+    {"id":"J06","nombre":"Fausto Zorzal"},
+    {"id":"J07","nombre":"Gael Aromo"},
+    {"id":"J08","nombre":"Hugo Calandria"},
+    {"id":"J09","nombre":"Ismael Sauce"},
+    {"id":"J10","nombre":"Joel Benteveo"},
+    {"id":"J11","nombre":"Kevin Timbó"},
+    {"id":"J12","nombre":"Lautaro Algarrobo"},
+    {"id":"J13","nombre":"Manuel Chingolo"},
+    {"id":"J14","nombre":"Nahuel Tala"},
+    {"id":"J15","nombre":"Oliverio Jilguero"},
+    {"id":"J16","nombre":"Patricio Molle"},
+    {"id":"J17","nombre":"Ramiro Tero"},
+    {"id":"J18","nombre":"Simón Espinillo"},
+    {"id":"J19","nombre":"Teo Cardenal"},
+    {"id":"J20","nombre":"Uriel Guayacán"},
+    {"id":"J21","nombre":"Valentín Tacuara"},
+    {"id":"J22","nombre":"Walter Lapacho"},
+    {"id":"J23","nombre":"Yago Ceibo"},
+    {"id":"J24","nombre":"Zenón Ombú"},
+    {"id":"J25","nombre":"Axel Hornero"},
+    {"id":"J26","nombre":"Benicio Quebracho"},
+    {"id":"J27","nombre":"Camilo Zorzal"},
+    {"id":"J28","nombre":"Darío Aromo"},
+    {"id":"J29","nombre":"Emir Calandria"},
+    {"id":"J30","nombre":"Franco Sauce"},
+    {"id":"J31","nombre":"Abril Benteveo"},
+    {"id":"J32","nombre":"Bianca Timbó"},
+    {"id":"J33","nombre":"Carla Algarrobo"},
+    {"id":"J34","nombre":"Delfina Chingolo"},
+    {"id":"J35","nombre":"Emma Tala"},
+    {"id":"J36","nombre":"Fiona Jilguero"},
+    {"id":"J37","nombre":"Greta Molle"},
+    {"id":"J38","nombre":"Helena Tero"},
+    {"id":"J39","nombre":"Inés Espinillo"},
+    {"id":"J40","nombre":"Jazmín Cardenal"},
+    {"id":"J41","nombre":"Kiara Guayacán"},
+    {"id":"J42","nombre":"Lola Tacuara"},
+    {"id":"J43","nombre":"Mora Lapacho"},
+    {"id":"J44","nombre":"Nina Ceibo"},
+    {"id":"J45","nombre":"Olivia Ombú"},
+    {"id":"J46","nombre":"Pilar Hornero"},
+    {"id":"J47","nombre":"Renata Quebracho"},
+    {"id":"J48","nombre":"Sol Zorzal"},
+    {"id":"J49","nombre":"Tania Aromo"},
+    {"id":"J50","nombre":"Uma Calandria"},
+    {"id":"J51","nombre":"Violeta Sauce"},
+    {"id":"J52","nombre":"Wanda Benteveo"},
+    {"id":"J53","nombre":"Xiomara Timbó"},
+    {"id":"J54","nombre":"Zoe Algarrobo"},
+    {"id":"J55","nombre":"Ambar Chingolo"},
+    {"id":"J56","nombre":"Brisa Tala"},
+    {"id":"J57","nombre":"Celeste Jilguero"},
+    {"id":"J58","nombre":"Dafne Molle"},
+    {"id":"J59","nombre":"Elisa Tero"},
+    {"id":"J60","nombre":"Flora Espinillo"}
+  ],
+  "liga": {
+    "nombre": "Liga de Otoño 2027",
+    "categorias": [
+      {
+        "id": "caballeros-a",
+        "nombre": "Caballeros A",
+        "equipos": [
+          {
+            "id": "C1",
+            "nombre": "Drop",
+            "jugadores": [
+              "J01",
+              "J07",
+              "J13",
+              "J19",
+              "J25"
+            ]
+          },
+          {
+            "id": "C2",
+            "nombre": "Volea",
+            "jugadores": [
+              "J02",
+              "J08",
+              "J14",
+              "J20",
+              "J26"
+            ]
+          },
+          {
+            "id": "C3",
+            "nombre": "Slice",
+            "jugadores": [
+              "J03",
+              "J09",
+              "J15",
+              "J21",
+              "J27"
+            ]
+          },
+          {
+            "id": "C4",
+            "nombre": "Globo",
+            "jugadores": [
+              "J04",
+              "J10",
+              "J16",
+              "J22",
+              "J28"
+            ]
+          },
+          {
+            "id": "C5",
+            "nombre": "Passing",
+            "jugadores": [
+              "J05",
+              "J11",
+              "J17",
+              "J23",
+              "J29"
+            ]
+          },
+          {
+            "id": "C6",
+            "nombre": "Revés",
+            "jugadores": [
+              "J06",
+              "J12",
+              "J18",
+              "J24",
+              "J30"
+            ]
+          }
+        ],
+        "series": [
+          {
+            "id": "C-F1-1",
+            "numeroFecha": 1,
+            "fecha": "2027-03-06",
+            "hora": "09:00",
+            "local": "C1",
+            "visitante": "C6",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J07"
+                ],
+                "visitante": [
+                  "J24"
+                ],
+                "marcador": "6-3 6-3"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J19",
+                  "J13"
+                ],
+                "visitante": [
+                  "J30",
+                  "J06"
+                ],
+                "marcador": "4-6 6-4 7-6"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J25",
+                  "J01"
+                ],
+                "visitante": [
+                  "J12",
+                  "J18"
+                ],
+                "marcador": "6-4 1-6 7-6"
+              }
+            ]
+          },
+          {
+            "id": "C-F1-2",
+            "numeroFecha": 1,
+            "fecha": "2027-03-06",
+            "hora": "10:30",
+            "local": "C5",
+            "visitante": "C2",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J29"
+                ],
+                "visitante": [
+                  "J14"
+                ],
+                "marcador": "2-6 1-6"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J17",
+                  "J11"
+                ],
+                "visitante": [
+                  "J08",
+                  "J20"
+                ],
+                "marcador": "7-5 6-1"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J05",
+                  "J23"
+                ],
+                "visitante": [
+                  "J26",
+                  "J02"
+                ],
+                "marcador": "6-1 6-4"
+              }
+            ]
+          },
+          {
+            "id": "C-F1-3",
+            "numeroFecha": 1,
+            "fecha": "2027-03-06",
+            "hora": "12:00",
+            "local": "C3",
+            "visitante": "C4",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J15"
+                ],
+                "visitante": [
+                  "J28"
+                ],
+                "marcador": "6-7 6-4 7-6"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J09",
+                  "J27"
+                ],
+                "visitante": [
+                  "J10",
+                  "J22"
+                ],
+                "marcador": "7-6 6-3"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J03",
+                  "J21"
+                ],
+                "visitante": [
+                  "J04",
+                  "J16"
+                ],
+                "marcador": "3-6 3-6"
+              }
+            ]
+          },
+          {
+            "id": "C-F2-1",
+            "numeroFecha": 2,
+            "fecha": "2027-03-13",
+            "hora": "09:00",
+            "local": "C2",
+            "visitante": "C1",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J02"
+                ],
+                "visitante": [
+                  "J07"
+                ],
+                "marcador": "6-3 6-4"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J26",
+                  "J08"
+                ],
+                "visitante": [
+                  "J13",
+                  "J25"
+                ],
+                "marcador": "7-6 6-3"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J14",
+                  "J20"
+                ],
+                "visitante": [
+                  "J19",
+                  "J01"
+                ],
+                "marcador": "4-6 6-4 6-7"
+              }
+            ]
+          },
+          {
+            "id": "C-F2-2",
+            "numeroFecha": 2,
+            "fecha": "2027-03-13",
+            "hora": "10:30",
+            "local": "C3",
+            "visitante": "C6",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J09"
+                ],
+                "visitante": [
+                  "J18"
+                ],
+                "marcador": "4-6 1-6"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J15",
+                  "J27"
+                ],
+                "visitante": [
+                  "J12",
+                  "J06"
+                ],
+                "marcador": "6-2 4-6 7-6"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J21",
+                  "J03"
+                ],
+                "visitante": [
+                  "J30",
+                  "J24"
+                ],
+                "marcador": "7-5 7-5"
+              }
+            ]
+          },
+          {
+            "id": "C-F2-3",
+            "numeroFecha": 2,
+            "fecha": "2027-03-13",
+            "hora": "12:00",
+            "local": "C5",
+            "visitante": "C4",
+            "estado": "walkover",
+            "ganador": "local"
+          },
+          {
+            "id": "C-F3-1",
+            "numeroFecha": 3,
+            "fecha": "2027-03-20",
+            "hora": "09:00",
+            "local": "C1",
+            "visitante": "C3",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J19"
+                ],
+                "visitante": [
+                  "J21"
+                ],
+                "marcador": "6-2 6-2"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J25",
+                  "J01"
+                ],
+                "visitante": [
+                  "J15",
+                  "J03"
+                ],
+                "marcador": "6-2 5-7 6-7"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J07",
+                  "J13"
+                ],
+                "visitante": [
+                  "J09",
+                  "J27"
+                ],
+                "marcador": "3-6 3-6"
+              }
+            ]
+          },
+          {
+            "id": "C-F3-2",
+            "numeroFecha": 3,
+            "fecha": "2027-03-20",
+            "hora": "10:30",
+            "local": "C2",
+            "visitante": "C4",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J02"
+                ],
+                "visitante": [
+                  "J22"
+                ],
+                "marcador": "6-2 6-3"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J20",
+                  "J26"
+                ],
+                "visitante": [
+                  "J10",
+                  "J04"
+                ],
+                "marcador": "4-6 6-7"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J08",
+                  "J14"
+                ],
+                "visitante": [
+                  "J28",
+                  "J16"
+                ],
+                "marcador": "6-3 6-4"
+              }
+            ]
+          },
+          {
+            "id": "C-F3-3",
+            "numeroFecha": 3,
+            "fecha": "2027-03-20",
+            "hora": "12:00",
+            "local": "C5",
+            "visitante": "C6",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J05"
+                ],
+                "visitante": [
+                  "J24"
+                ],
+                "marcador": "6-3 2-6 6-7"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J11",
+                  "J17"
+                ],
+                "visitante": [
+                  "J30",
+                  "J06"
+                ],
+                "marcador": "1-6 7-6 7-6"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J29",
+                  "J23"
+                ],
+                "visitante": [
+                  "J18",
+                  "J12"
+                ],
+                "marcador": "3-6 3-6"
+              }
+            ]
+          },
+          {
+            "id": "C-F4-1",
+            "numeroFecha": 4,
+            "fecha": "2027-03-27",
+            "hora": "09:00",
+            "local": "C4",
+            "visitante": "C1",
+            "estado": "programada"
+          },
+          {
+            "id": "C-F4-2",
+            "numeroFecha": 4,
+            "fecha": "2027-03-27",
+            "hora": "10:30",
+            "local": "C5",
+            "visitante": "C3",
+            "estado": "programada"
+          },
+          {
+            "id": "C-F4-3",
+            "numeroFecha": 4,
+            "fecha": "2027-03-27",
+            "hora": "12:00",
+            "local": "C2",
+            "visitante": "C6",
+            "estado": "programada"
+          },
+          {
+            "id": "C-F5-1",
+            "numeroFecha": 5,
+            "fecha": "2027-04-03",
+            "hora": "09:00",
+            "local": "C1",
+            "visitante": "C5",
+            "estado": "programada"
+          },
+          {
+            "id": "C-F5-2",
+            "numeroFecha": 5,
+            "fecha": "2027-04-03",
+            "hora": "10:30",
+            "local": "C4",
+            "visitante": "C6",
+            "estado": "programada"
+          },
+          {
+            "id": "C-F5-3",
+            "numeroFecha": 5,
+            "fecha": "2027-04-03",
+            "hora": "12:00",
+            "local": "C2",
+            "visitante": "C3",
+            "estado": "programada"
+          }
+        ]
+      },
+      {
+        "id": "damas-a",
+        "nombre": "Damas A",
+        "equipos": [
+          {
+            "id": "D1",
+            "nombre": "Drop",
+            "jugadores": [
+              "J31",
+              "J37",
+              "J43",
+              "J49",
+              "J55"
+            ]
+          },
+          {
+            "id": "D2",
+            "nombre": "Volea",
+            "jugadores": [
+              "J32",
+              "J38",
+              "J44",
+              "J50",
+              "J56"
+            ]
+          },
+          {
+            "id": "D3",
+            "nombre": "Slice",
+            "jugadores": [
+              "J33",
+              "J39",
+              "J45",
+              "J51",
+              "J57"
+            ]
+          },
+          {
+            "id": "D4",
+            "nombre": "Globo",
+            "jugadores": [
+              "J34",
+              "J40",
+              "J46",
+              "J52",
+              "J58"
+            ]
+          },
+          {
+            "id": "D5",
+            "nombre": "Passing",
+            "jugadores": [
+              "J35",
+              "J41",
+              "J47",
+              "J53",
+              "J59"
+            ]
+          },
+          {
+            "id": "D6",
+            "nombre": "Revés",
+            "jugadores": [
+              "J36",
+              "J42",
+              "J48",
+              "J54",
+              "J60"
+            ]
+          }
+        ],
+        "series": [
+          {
+            "id": "D-F1-1",
+            "numeroFecha": 1,
+            "fecha": "2027-03-06",
+            "hora": "13:30",
+            "local": "D1",
+            "visitante": "D6",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J43"
+                ],
+                "visitante": [
+                  "J60"
+                ],
+                "marcador": "6-3 6-1"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J55",
+                  "J31"
+                ],
+                "visitante": [
+                  "J42",
+                  "J54"
+                ],
+                "marcador": "1-6 1-6"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J37",
+                  "J49"
+                ],
+                "visitante": [
+                  "J48",
+                  "J36"
+                ],
+                "marcador": "7-6 7-6"
+              }
+            ]
+          },
+          {
+            "id": "D-F1-2",
+            "numeroFecha": 1,
+            "fecha": "2027-03-06",
+            "hora": "15:00",
+            "local": "D5",
+            "visitante": "D2",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J35"
+                ],
+                "visitante": [
+                  "J50"
+                ],
+                "marcador": "1-6 6-3 6-7"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J47",
+                  "J41"
+                ],
+                "visitante": [
+                  "J32",
+                  "J38"
+                ],
+                "marcador": "5-7 4-6"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J53",
+                  "J59"
+                ],
+                "visitante": [
+                  "J56",
+                  "J44"
+                ],
+                "marcador": "6-7 6-1 7-6"
+              }
+            ]
+          },
+          {
+            "id": "D-F1-3",
+            "numeroFecha": 1,
+            "fecha": "2027-03-06",
+            "hora": "16:30",
+            "local": "D3",
+            "visitante": "D4",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J57"
+                ],
+                "visitante": [
+                  "J46"
+                ],
+                "marcador": "3-6 6-7"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J39",
+                  "J45"
+                ],
+                "visitante": [
+                  "J58",
+                  "J34"
+                ],
+                "marcador": "6-1 7-5"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J33",
+                  "J51"
+                ],
+                "visitante": [
+                  "J52",
+                  "J40"
+                ],
+                "marcador": "5-7 6-4 6-7"
+              }
+            ]
+          },
+          {
+            "id": "D-F2-1",
+            "numeroFecha": 2,
+            "fecha": "2027-03-13",
+            "hora": "13:30",
+            "local": "D2",
+            "visitante": "D1",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J56"
+                ],
+                "visitante": [
+                  "J31"
+                ],
+                "marcador": "1-6 6-4 6-7"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J44",
+                  "J32"
+                ],
+                "visitante": [
+                  "J43",
+                  "J55"
+                ],
+                "marcador": "3-6 1-6"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J50",
+                  "J38"
+                ],
+                "visitante": [
+                  "J49",
+                  "J37"
+                ],
+                "marcador": "4-6 3-6"
+              }
+            ]
+          },
+          {
+            "id": "D-F2-2",
+            "numeroFecha": 2,
+            "fecha": "2027-03-13",
+            "hora": "15:00",
+            "local": "D3",
+            "visitante": "D6",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J57"
+                ],
+                "visitante": [
+                  "J42"
+                ],
+                "marcador": "6-4 5-7 6-7"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J51",
+                  "J39"
+                ],
+                "visitante": [
+                  "J36",
+                  "J54"
+                ],
+                "marcador": "6-1 6-2"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J33",
+                  "J45"
+                ],
+                "visitante": [
+                  "J48",
+                  "J60"
+                ],
+                "marcador": "6-3 6-2"
+              }
+            ]
+          },
+          {
+            "id": "D-F2-3",
+            "numeroFecha": 2,
+            "fecha": "2027-03-13",
+            "hora": "16:30",
+            "local": "D5",
+            "visitante": "D4",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J35"
+                ],
+                "visitante": [
+                  "J58"
+                ],
+                "marcador": "6-2 1-6 6-7"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J41",
+                  "J59"
+                ],
+                "visitante": [
+                  "J40",
+                  "J46"
+                ],
+                "marcador": "6-2 3-6 6-7"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J47",
+                  "J53"
+                ],
+                "visitante": [
+                  "J52",
+                  "J34"
+                ],
+                "marcador": "7-5 3-6 7-6"
+              }
+            ]
+          },
+          {
+            "id": "D-F3-1",
+            "numeroFecha": 3,
+            "fecha": "2027-03-20",
+            "hora": "13:30",
+            "local": "D1",
+            "visitante": "D3",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J49"
+                ],
+                "visitante": [
+                  "J39"
+                ],
+                "marcador": "6-4 6-4"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J31",
+                  "J37"
+                ],
+                "visitante": [
+                  "J45",
+                  "J57"
+                ],
+                "marcador": "7-5 6-7 7-6"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J43",
+                  "J55"
+                ],
+                "visitante": [
+                  "J33",
+                  "J51"
+                ],
+                "marcador": "6-4 6-3"
+              }
+            ]
+          },
+          {
+            "id": "D-F3-2",
+            "numeroFecha": 3,
+            "fecha": "2027-03-20",
+            "hora": "15:00",
+            "local": "D2",
+            "visitante": "D4",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J56"
+                ],
+                "visitante": [
+                  "J58"
+                ],
+                "marcador": "6-3 7-5"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J50",
+                  "J44"
+                ],
+                "visitante": [
+                  "J52",
+                  "J34"
+                ],
+                "marcador": "6-4 7-5"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J32",
+                  "J38"
+                ],
+                "visitante": [
+                  "J46",
+                  "J40"
+                ],
+                "marcador": "6-3 7-6"
+              }
+            ]
+          },
+          {
+            "id": "D-F3-3",
+            "numeroFecha": 3,
+            "fecha": "2027-03-20",
+            "hora": "16:30",
+            "local": "D5",
+            "visitante": "D6",
+            "estado": "jugada",
+            "partidos": [
+              {
+                "modalidad": "single",
+                "local": [
+                  "J41"
+                ],
+                "visitante": [
+                  "J42"
+                ],
+                "marcador": "6-4 5-7 6-7"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J53",
+                  "J59"
+                ],
+                "visitante": [
+                  "J54",
+                  "J60"
+                ],
+                "marcador": "4-6 6-7"
+              },
+              {
+                "modalidad": "dobles",
+                "local": [
+                  "J35",
+                  "J47"
+                ],
+                "visitante": [
+                  "J36",
+                  "J48"
+                ],
+                "marcador": "6-2 6-3"
+              }
+            ]
+          },
+          {
+            "id": "D-F4-1",
+            "numeroFecha": 4,
+            "fecha": "2027-03-27",
+            "hora": "13:30",
+            "local": "D4",
+            "visitante": "D1",
+            "estado": "programada"
+          },
+          {
+            "id": "D-F4-2",
+            "numeroFecha": 4,
+            "fecha": "2027-03-27",
+            "hora": "15:00",
+            "local": "D5",
+            "visitante": "D3",
+            "estado": "programada"
+          },
+          {
+            "id": "D-F4-3",
+            "numeroFecha": 4,
+            "fecha": "2027-03-27",
+            "hora": "16:30",
+            "local": "D2",
+            "visitante": "D6",
+            "estado": "programada"
+          },
+          {
+            "id": "D-F5-1",
+            "numeroFecha": 5,
+            "fecha": "2027-04-03",
+            "hora": "13:30",
+            "local": "D1",
+            "visitante": "D5",
+            "estado": "programada"
+          },
+          {
+            "id": "D-F5-2",
+            "numeroFecha": 5,
+            "fecha": "2027-04-03",
+            "hora": "15:00",
+            "local": "D4",
+            "visitante": "D6",
+            "estado": "programada"
+          },
+          {
+            "id": "D-F5-3",
+            "numeroFecha": 5,
+            "fecha": "2027-04-03",
+            "hora": "16:30",
+            "local": "D2",
+            "visitante": "D3",
+            "estado": "programada"
+          }
+        ]
+      }
+    ]
+  },
+  "circuito": {
+    "nombre": "Circuito mensual",
+    "anio": 2027,
+    "categorias": [
+      {
+        "id": "caballeros-primera",
+        "nombre": "Caballeros Primera"
+      },
+      {
+        "id": "damas-primera",
+        "nombre": "Damas Primera"
+      }
+    ],
+    "torneos": [
+      {
+        "id": "enero",
+        "nombre": "Torneo de Enero",
+        "tipo": "grand_slam"
+      },
+      {
+        "id": "febrero",
+        "nombre": "Torneo de Febrero",
+        "tipo": "normal"
+      },
+      {
+        "id": "marzo",
+        "nombre": "Torneo de Marzo",
+        "tipo": "normal"
+      }
+    ],
+    "partidos": [
+      {
+        "torneo": "enero",
+        "categoria": "caballeros-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-01-10",
+        "local": "J01",
+        "visitante": "J11",
+        "marcador": "6-4 6-4"
+      },
+      {
+        "torneo": "enero",
+        "categoria": "caballeros-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-01-10",
+        "local": "J10",
+        "visitante": "J09",
+        "marcador": "2-6 2-6"
+      },
+      {
+        "torneo": "enero",
+        "categoria": "caballeros-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-01-10",
+        "local": "J06",
+        "visitante": "J05",
+        "marcador": "6-3 7-6"
+      },
+      {
+        "torneo": "enero",
+        "categoria": "caballeros-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-01-10",
+        "local": "J08",
+        "visitante": "J07",
+        "marcador": "3-6 6-1 6-7"
+      },
+      {
+        "torneo": "enero",
+        "categoria": "caballeros-primera",
+        "ronda": "semifinal",
+        "fecha": "2027-01-17",
+        "local": "J01",
+        "visitante": "J09",
+        "marcador": "6-4 3-6 6-7"
+      },
+      {
+        "torneo": "enero",
+        "categoria": "caballeros-primera",
+        "ronda": "semifinal",
+        "fecha": "2027-01-17",
+        "local": "J06",
+        "visitante": "J07",
+        "marcador": "3-6 5-7"
+      },
+      {
+        "torneo": "enero",
+        "categoria": "caballeros-primera",
+        "ronda": "final",
+        "fecha": "2027-01-24",
+        "local": "J09",
+        "visitante": "J07",
+        "marcador": "6-7 2-6"
+      },
+      {
+        "torneo": "enero",
+        "categoria": "damas-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-01-10",
+        "local": "J37",
+        "visitante": "J32",
+        "marcador": "6-4 6-3"
+      },
+      {
+        "torneo": "enero",
+        "categoria": "damas-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-01-10",
+        "local": "J33",
+        "visitante": "J40",
+        "marcador": "3-6 6-7"
+      },
+      {
+        "torneo": "enero",
+        "categoria": "damas-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-01-10",
+        "local": "J38",
+        "visitante": "J35",
+        "marcador": "7-5 3-6 7-6"
+      },
+      {
+        "torneo": "enero",
+        "categoria": "damas-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-01-10",
+        "local": "J41",
+        "visitante": "J31",
+        "marcador": "5-7 6-2 7-6"
+      },
+      {
+        "torneo": "enero",
+        "categoria": "damas-primera",
+        "ronda": "semifinal",
+        "fecha": "2027-01-17",
+        "local": "J37",
+        "visitante": "J40",
+        "marcador": "4-6 1-6"
+      },
+      {
+        "torneo": "enero",
+        "categoria": "damas-primera",
+        "ronda": "semifinal",
+        "fecha": "2027-01-17",
+        "local": "J38",
+        "visitante": "J41",
+        "marcador": "6-4 6-4"
+      },
+      {
+        "torneo": "enero",
+        "categoria": "damas-primera",
+        "ronda": "final",
+        "fecha": "2027-01-24",
+        "local": "J40",
+        "visitante": "J38",
+        "marcador": "6-4 6-3"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "caballeros-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-02-07",
+        "local": "J12",
+        "visitante": "J10",
+        "marcador": "2-6 6-3 6-7"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "caballeros-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-02-07",
+        "local": "J11",
+        "visitante": "J08",
+        "marcador": "6-7 7-6 7-6"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "caballeros-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-02-07",
+        "local": "J07",
+        "visitante": "J06",
+        "marcador": "3-6 6-7"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "caballeros-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-02-07",
+        "local": "J03",
+        "visitante": "J02",
+        "marcador": "4-6 5-7"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "caballeros-primera",
+        "ronda": "semifinal",
+        "fecha": "2027-02-14",
+        "local": "J10",
+        "visitante": "J11",
+        "marcador": "7-6 4-6 6-7"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "caballeros-primera",
+        "ronda": "semifinal",
+        "fecha": "2027-02-14",
+        "local": "J06",
+        "visitante": "J02",
+        "marcador": "4-6 3-6"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "caballeros-primera",
+        "ronda": "final",
+        "fecha": "2027-02-21",
+        "local": "J11",
+        "visitante": "J02",
+        "marcador": "3-6 6-4 6-4"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "damas-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-02-07",
+        "local": "J39",
+        "visitante": "J41",
+        "marcador": "6-3 7-5"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "damas-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-02-07",
+        "local": "J32",
+        "visitante": "J33",
+        "marcador": "3-6 4-6"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "damas-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-02-07",
+        "local": "J36",
+        "visitante": "J37",
+        "marcador": "6-7 6-7"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "damas-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-02-07",
+        "local": "J42",
+        "visitante": "J40",
+        "marcador": "3-6 3-6"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "damas-primera",
+        "ronda": "semifinal",
+        "fecha": "2027-02-14",
+        "local": "J39",
+        "visitante": "J33",
+        "marcador": "6-2 6-4"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "damas-primera",
+        "ronda": "semifinal",
+        "fecha": "2027-02-14",
+        "local": "J37",
+        "visitante": "J40",
+        "marcador": "2-6 4-6"
+      },
+      {
+        "torneo": "febrero",
+        "categoria": "damas-primera",
+        "ronda": "final",
+        "fecha": "2027-02-21",
+        "local": "J39",
+        "visitante": "J40",
+        "marcador": "3-6 4-6"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "caballeros-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-03-07",
+        "local": "J11",
+        "visitante": "J12",
+        "marcador": "5-7 7-6 7-6"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "caballeros-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-03-07",
+        "local": "J09",
+        "visitante": "J02",
+        "marcador": "6-2 6-4"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "caballeros-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-03-07",
+        "local": "J06",
+        "visitante": "J01",
+        "marcador": "3-6 7-5 6-7"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "caballeros-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-03-07",
+        "local": "J10",
+        "visitante": "J08",
+        "marcador": "5-7 5-7"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "caballeros-primera",
+        "ronda": "semifinal",
+        "fecha": "2027-03-14",
+        "local": "J11",
+        "visitante": "J09",
+        "marcador": "6-3 7-5"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "caballeros-primera",
+        "ronda": "semifinal",
+        "fecha": "2027-03-14",
+        "local": "J01",
+        "visitante": "J08",
+        "marcador": "6-3 6-3"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "caballeros-primera",
+        "ronda": "final",
+        "fecha": "2027-03-21",
+        "local": "J11",
+        "visitante": "J01",
+        "marcador": "4-6 3-6"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "damas-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-03-07",
+        "local": "J40",
+        "visitante": "J33",
+        "marcador": "7-6 7-5"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "damas-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-03-07",
+        "local": "J32",
+        "visitante": "J42",
+        "marcador": "4-6 5-7"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "damas-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-03-07",
+        "local": "J41",
+        "visitante": "J39",
+        "marcador": "2-6 3-6"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "damas-primera",
+        "ronda": "cuartos",
+        "fecha": "2027-03-07",
+        "local": "J36",
+        "visitante": "J38",
+        "marcador": "5-7 2-6"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "damas-primera",
+        "ronda": "semifinal",
+        "fecha": "2027-03-14",
+        "local": "J40",
+        "visitante": "J42",
+        "marcador": "6-7 2-6"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "damas-primera",
+        "ronda": "semifinal",
+        "fecha": "2027-03-14",
+        "local": "J39",
+        "visitante": "J38",
+        "marcador": "6-2 6-3"
+      },
+      {
+        "torneo": "marzo",
+        "categoria": "damas-primera",
+        "ronda": "final",
+        "fecha": "2027-03-21",
+        "local": "J42",
+        "visitante": "J39",
+        "marcador": "6-3 3-6 6-2"
+      }
+    ]
+  },
+  "turnos": [
+    {"id":"T0001","fecha":"2027-03-01","cancha":1,"desde":"08:00","hasta":"09:30","tipo":"del_dia","estado":"confirmado","titular":"Adrián Lapacho"},
+    {"id":"T0002","fecha":"2027-03-01","cancha":2,"desde":"10:30","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Mora Lapacho"},
+    {"id":"T0003","fecha":"2027-03-01","cancha":3,"desde":"13:00","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Celeste Jilguero"},
+    {"id":"T0004","fecha":"2027-03-01","cancha":1,"desde":"13:30","hasta":"14:30","tipo":"del_dia","estado":"confirmado","titular":"Brisa Tala"},
+    {"id":"T0005","fecha":"2027-03-01","cancha":4,"desde":"14:30","hasta":"16:00","tipo":"del_dia","estado":"confirmado","titular":"Elías Quebracho"},
+    {"id":"T0006","fecha":"2027-03-01","cancha":3,"desde":"15:30","hasta":"16:30","tipo":"del_dia","estado":"confirmado","titular":"Renata Quebracho"},
+    {"id":"T0007","fecha":"2027-03-01","cancha":2,"desde":"16:00","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Zenón Ombú"},
+    {"id":"T0008","fecha":"2027-03-01","cancha":1,"desde":"16:30","hasta":"17:30","tipo":"del_dia","estado":"confirmado","titular":"Greta Molle"},
+    {"id":"T0009","fecha":"2027-03-01","cancha":2,"desde":"17:00","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0010","fecha":"2027-03-01","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Gael Aromo"},
+    {"id":"T0011","fecha":"2027-03-01","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0012","fecha":"2027-03-01","cancha":4,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Uma Calandria"},
+    {"id":"T0013","fecha":"2027-03-01","cancha":3,"desde":"18:30","hasta":"20:00","tipo":"del_dia","estado":"confirmado","titular":"Uma Calandria"},
+    {"id":"T0014","fecha":"2027-03-01","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Hugo Calandria"},
+    {"id":"T0015","fecha":"2027-03-01","cancha":2,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Ismael Sauce"},
+    {"id":"T0016","fecha":"2027-03-01","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Brisa Tala"},
+    {"id":"T0017","fecha":"2027-03-01","cancha":1,"desde":"20:30","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Olivia Ombú"},
+    {"id":"T0018","fecha":"2027-03-01","cancha":2,"desde":"21:00","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Violeta Sauce"},
+    {"id":"T0019","fecha":"2027-03-01","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0020","fecha":"2027-03-01","cancha":1,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Nina Ceibo"},
+    {"id":"T0021","fecha":"2027-03-01","cancha":3,"desde":"21:30","hasta":"23:00","tipo":"del_dia","estado":"confirmado","titular":"Renata Quebracho"},
+    {"id":"T0022","fecha":"2027-03-02","cancha":1,"desde":"09:30","hasta":"10:30","tipo":"del_dia","estado":"confirmado","titular":"Uriel Guayacán"},
+    {"id":"T0023","fecha":"2027-03-02","cancha":2,"desde":"13:00","hasta":"14:30","tipo":"del_dia","estado":"confirmado","titular":"Dafne Molle"},
+    {"id":"T0024","fecha":"2027-03-02","cancha":1,"desde":"14:00","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Dafne Molle"},
+    {"id":"T0025","fecha":"2027-03-02","cancha":3,"desde":"14:00","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Teo Cardenal"},
+    {"id":"T0026","fecha":"2027-03-02","cancha":4,"desde":"14:00","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Flora Espinillo"},
+    {"id":"T0027","fecha":"2027-03-02","cancha":1,"desde":"15:00","hasta":"16:00","tipo":"del_dia","estado":"confirmado","titular":"Ramiro Tero"},
+    {"id":"T0028","fecha":"2027-03-02","cancha":4,"desde":"15:00","hasta":"16:30","tipo":"del_dia","estado":"confirmado","titular":"Carla Algarrobo"},
+    {"id":"T0029","fecha":"2027-03-02","cancha":2,"desde":"16:30","hasta":"17:30","tipo":"del_dia","estado":"confirmado","titular":"Inés Espinillo"},
+    {"id":"T0030","fecha":"2027-03-02","cancha":1,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Teo Cardenal"},
+    {"id":"T0031","fecha":"2027-03-02","cancha":3,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Wanda Benteveo"},
+    {"id":"T0032","fecha":"2027-03-02","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Araucaria con Helena Tero"},
+    {"id":"T0033","fecha":"2027-03-02","cancha":2,"desde":"17:30","hasta":"18:30","tipo":"del_dia","estado":"cancelado","titular":"Adrián Lapacho"},
+    {"id":"T0034","fecha":"2027-03-02","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0035","fecha":"2027-03-02","cancha":3,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Emir Calandria"},
+    {"id":"T0036","fecha":"2027-03-02","cancha":4,"desde":"18:00","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Walter Lapacho"},
+    {"id":"T0037","fecha":"2027-03-02","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0038","fecha":"2027-03-02","cancha":1,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Zoe Algarrobo"},
+    {"id":"T0039","fecha":"2027-03-02","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Greta Molle"},
+    {"id":"T0040","fecha":"2027-03-02","cancha":4,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Lautaro Algarrobo"},
+    {"id":"T0041","fecha":"2027-03-02","cancha":2,"desde":"20:30","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Abril Benteveo"},
+    {"id":"T0042","fecha":"2027-03-02","cancha":1,"desde":"21:00","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Kiara Guayacán"},
+    {"id":"T0043","fecha":"2027-03-02","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Bianca Timbó"},
+    {"id":"T0044","fecha":"2027-03-02","cancha":3,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Gael Aromo"},
+    {"id":"T0045","fecha":"2027-03-03","cancha":1,"desde":"09:00","hasta":"10:30","tipo":"del_dia","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0046","fecha":"2027-03-03","cancha":4,"desde":"09:30","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Ramiro Tero"},
+    {"id":"T0047","fecha":"2027-03-03","cancha":1,"desde":"11:00","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Fausto Zorzal"},
+    {"id":"T0048","fecha":"2027-03-03","cancha":3,"desde":"11:00","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Ismael Sauce"},
+    {"id":"T0049","fecha":"2027-03-03","cancha":4,"desde":"11:00","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0050","fecha":"2027-03-03","cancha":2,"desde":"11:30","hasta":"12:30","tipo":"del_dia","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0051","fecha":"2027-03-03","cancha":1,"desde":"15:30","hasta":"16:30","tipo":"del_dia","estado":"confirmado","titular":"Teo Cardenal"},
+    {"id":"T0052","fecha":"2027-03-03","cancha":1,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Abril Benteveo"},
+    {"id":"T0053","fecha":"2027-03-03","cancha":3,"desde":"17:00","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Inés Espinillo"},
+    {"id":"T0054","fecha":"2027-03-03","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Ciro Ombú"},
+    {"id":"T0055","fecha":"2027-03-03","cancha":2,"desde":"17:30","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0056","fecha":"2027-03-03","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Pehuén, grupo de adultos"},
+    {"id":"T0057","fecha":"2027-03-03","cancha":4,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Yago Ceibo"},
+    {"id":"T0058","fecha":"2027-03-03","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Xiomara Timbó"},
+    {"id":"T0059","fecha":"2027-03-03","cancha":4,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0060","fecha":"2027-03-03","cancha":1,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"cancelado","titular":"Benicio Quebracho"},
+    {"id":"T0061","fecha":"2027-03-03","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Inés Espinillo"},
+    {"id":"T0062","fecha":"2027-03-03","cancha":1,"desde":"21:00","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Celeste Jilguero"},
+    {"id":"T0063","fecha":"2027-03-03","cancha":2,"desde":"21:00","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Renata Quebracho"},
+    {"id":"T0064","fecha":"2027-03-03","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Ambar Chingolo"},
+    {"id":"T0065","fecha":"2027-03-03","cancha":3,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Manuel Chingolo"},
+    {"id":"T0066","fecha":"2027-03-04","cancha":3,"desde":"08:00","hasta":"09:30","tipo":"del_dia","estado":"confirmado","titular":"Zenón Ombú"},
+    {"id":"T0067","fecha":"2027-03-04","cancha":2,"desde":"08:30","hasta":"09:30","tipo":"del_dia","estado":"confirmado","titular":"Franco Sauce"},
+    {"id":"T0068","fecha":"2027-03-04","cancha":3,"desde":"10:30","hasta":"11:30","tipo":"del_dia","estado":"confirmado","titular":"Zoe Algarrobo"},
+    {"id":"T0069","fecha":"2027-03-04","cancha":3,"desde":"14:00","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0070","fecha":"2027-03-04","cancha":2,"desde":"15:30","hasta":"16:30","tipo":"del_dia","estado":"confirmado","titular":"Xiomara Timbó"},
+    {"id":"T0071","fecha":"2027-03-04","cancha":3,"desde":"15:30","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Walter Lapacho"},
+    {"id":"T0072","fecha":"2027-03-04","cancha":1,"desde":"16:00","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0073","fecha":"2027-03-04","cancha":1,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Fausto Zorzal"},
+    {"id":"T0074","fecha":"2027-03-04","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Araucaria con Kevin Timbó"},
+    {"id":"T0075","fecha":"2027-03-04","cancha":2,"desde":"17:30","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Camilo Zorzal"},
+    {"id":"T0076","fecha":"2027-03-04","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0077","fecha":"2027-03-04","cancha":3,"desde":"18:00","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Carla Algarrobo"},
+    {"id":"T0078","fecha":"2027-03-04","cancha":4,"desde":"18:00","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0079","fecha":"2027-03-04","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0080","fecha":"2027-03-04","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0081","fecha":"2027-03-04","cancha":4,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Ciro Ombú"},
+    {"id":"T0082","fecha":"2027-03-04","cancha":1,"desde":"20:30","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Teo Cardenal"},
+    {"id":"T0083","fecha":"2027-03-04","cancha":2,"desde":"20:30","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Uriel Guayacán"},
+    {"id":"T0084","fecha":"2027-03-04","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Gael Aromo"},
+    {"id":"T0085","fecha":"2027-03-04","cancha":3,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Fausto Zorzal"},
+    {"id":"T0086","fecha":"2027-03-05","cancha":2,"desde":"11:30","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Manuel Chingolo"},
+    {"id":"T0087","fecha":"2027-03-05","cancha":3,"desde":"12:00","hasta":"13:30","tipo":"del_dia","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0088","fecha":"2027-03-05","cancha":3,"desde":"14:00","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Darío Aromo"},
+    {"id":"T0089","fecha":"2027-03-05","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Dante Hornero"},
+    {"id":"T0090","fecha":"2027-03-05","cancha":2,"desde":"17:30","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Adrián Lapacho"},
+    {"id":"T0091","fecha":"2027-03-05","cancha":3,"desde":"17:30","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Sol Zorzal"},
+    {"id":"T0092","fecha":"2027-03-05","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Pehuén, grupo de adultos"},
+    {"id":"T0093","fecha":"2027-03-05","cancha":4,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Oliverio Jilguero"},
+    {"id":"T0094","fecha":"2027-03-05","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Nina Ceibo"},
+    {"id":"T0095","fecha":"2027-03-05","cancha":1,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Jazmín Cardenal"},
+    {"id":"T0096","fecha":"2027-03-05","cancha":4,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Joel Benteveo"},
+    {"id":"T0097","fecha":"2027-03-05","cancha":2,"desde":"20:00","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Darío Aromo"},
+    {"id":"T0098","fecha":"2027-03-05","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0099","fecha":"2027-03-05","cancha":1,"desde":"21:00","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Camilo Zorzal"},
+    {"id":"T0100","fecha":"2027-03-05","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0101","fecha":"2027-03-06","cancha":3,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Greta Molle"},
+    {"id":"T0102","fecha":"2027-03-06","cancha":1,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Drop vs Revés"},
+    {"id":"T0103","fecha":"2027-03-06","cancha":2,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Drop vs Revés"},
+    {"id":"T0104","fecha":"2027-03-06","cancha":3,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Drop vs Revés"},
+    {"id":"T0105","fecha":"2027-03-06","cancha":4,"desde":"09:00","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Mora Lapacho"},
+    {"id":"T0106","fecha":"2027-03-06","cancha":1,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Passing vs Volea"},
+    {"id":"T0107","fecha":"2027-03-06","cancha":2,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Passing vs Volea"},
+    {"id":"T0108","fecha":"2027-03-06","cancha":3,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Passing vs Volea"},
+    {"id":"T0109","fecha":"2027-03-06","cancha":4,"desde":"11:30","hasta":"12:30","tipo":"del_dia","estado":"confirmado","titular":"Elías Quebracho"},
+    {"id":"T0110","fecha":"2027-03-06","cancha":1,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Slice vs Globo"},
+    {"id":"T0111","fecha":"2027-03-06","cancha":2,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Slice vs Globo"},
+    {"id":"T0112","fecha":"2027-03-06","cancha":3,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Slice vs Globo"},
+    {"id":"T0113","fecha":"2027-03-06","cancha":4,"desde":"12:30","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Xiomara Timbó"},
+    {"id":"T0114","fecha":"2027-03-06","cancha":1,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Drop vs Revés"},
+    {"id":"T0115","fecha":"2027-03-06","cancha":2,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Drop vs Revés"},
+    {"id":"T0116","fecha":"2027-03-06","cancha":3,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Drop vs Revés"},
+    {"id":"T0117","fecha":"2027-03-06","cancha":4,"desde":"14:00","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Brisa Tala"},
+    {"id":"T0118","fecha":"2027-03-06","cancha":1,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Passing vs Volea"},
+    {"id":"T0119","fecha":"2027-03-06","cancha":2,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Passing vs Volea"},
+    {"id":"T0120","fecha":"2027-03-06","cancha":3,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Passing vs Volea"},
+    {"id":"T0121","fecha":"2027-03-06","cancha":1,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Slice vs Globo"},
+    {"id":"T0122","fecha":"2027-03-06","cancha":2,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Slice vs Globo"},
+    {"id":"T0123","fecha":"2027-03-06","cancha":3,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Slice vs Globo"},
+    {"id":"T0124","fecha":"2027-03-07","cancha":3,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Benicio Quebracho"},
+    {"id":"T0125","fecha":"2027-03-07","cancha":1,"desde":"09:00","hasta":"10:30","tipo":"torneo","estado":"confirmado","titular":"Caballeros Primera, cuartos: Kevin Timbó vs Lautaro Algarrobo"},
+    {"id":"T0126","fecha":"2027-03-07","cancha":2,"desde":"09:00","hasta":"10:30","tipo":"torneo","estado":"confirmado","titular":"Caballeros Primera, cuartos: Ismael Sauce vs Bruno Ceibo"},
+    {"id":"T0127","fecha":"2027-03-07","cancha":3,"desde":"09:00","hasta":"10:30","tipo":"torneo","estado":"confirmado","titular":"Caballeros Primera, cuartos: Fausto Zorzal vs Adrián Lapacho"},
+    {"id":"T0128","fecha":"2027-03-07","cancha":4,"desde":"09:00","hasta":"10:30","tipo":"torneo","estado":"confirmado","titular":"Caballeros Primera, cuartos: Joel Benteveo vs Hugo Calandria"},
+    {"id":"T0129","fecha":"2027-03-07","cancha":1,"desde":"10:30","hasta":"12:00","tipo":"torneo","estado":"confirmado","titular":"Damas Primera, cuartos: Jazmín Cardenal vs Carla Algarrobo"},
+    {"id":"T0130","fecha":"2027-03-07","cancha":2,"desde":"10:30","hasta":"12:00","tipo":"torneo","estado":"confirmado","titular":"Damas Primera, cuartos: Bianca Timbó vs Lola Tacuara"},
+    {"id":"T0131","fecha":"2027-03-07","cancha":3,"desde":"10:30","hasta":"12:00","tipo":"torneo","estado":"confirmado","titular":"Damas Primera, cuartos: Kiara Guayacán vs Inés Espinillo"},
+    {"id":"T0132","fecha":"2027-03-07","cancha":4,"desde":"10:30","hasta":"12:00","tipo":"torneo","estado":"confirmado","titular":"Damas Primera, cuartos: Fiona Jilguero vs Helena Tero"},
+    {"id":"T0133","fecha":"2027-03-07","cancha":1,"desde":"12:00","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Adrián Lapacho"},
+    {"id":"T0134","fecha":"2027-03-07","cancha":2,"desde":"12:00","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Uma Calandria"},
+    {"id":"T0135","fecha":"2027-03-07","cancha":3,"desde":"12:00","hasta":"13:30","tipo":"del_dia","estado":"confirmado","titular":"Tania Aromo"},
+    {"id":"T0136","fecha":"2027-03-07","cancha":2,"desde":"13:00","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0137","fecha":"2027-03-07","cancha":4,"desde":"14:00","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Yago Ceibo"},
+    {"id":"T0138","fecha":"2027-03-07","cancha":4,"desde":"15:00","hasta":"16:00","tipo":"del_dia","estado":"confirmado","titular":"Greta Molle"},
+    {"id":"T0139","fecha":"2027-03-07","cancha":1,"desde":"15:30","hasta":"16:30","tipo":"del_dia","estado":"confirmado","titular":"Sol Zorzal"},
+    {"id":"T0140","fecha":"2027-03-07","cancha":4,"desde":"16:00","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Franco Sauce"},
+    {"id":"T0141","fecha":"2027-03-07","cancha":2,"desde":"16:30","hasta":"17:30","tipo":"del_dia","estado":"confirmado","titular":"Emir Calandria"},
+    {"id":"T0142","fecha":"2027-03-07","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Fausto Zorzal"},
+    {"id":"T0143","fecha":"2027-03-07","cancha":3,"desde":"18:00","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Adrián Lapacho"},
+    {"id":"T0144","fecha":"2027-03-08","cancha":4,"desde":"08:30","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Uma Calandria"},
+    {"id":"T0145","fecha":"2027-03-08","cancha":3,"desde":"09:30","hasta":"10:30","tipo":"del_dia","estado":"confirmado","titular":"Zenón Ombú"},
+    {"id":"T0146","fecha":"2027-03-08","cancha":1,"desde":"10:30","hasta":"11:30","tipo":"del_dia","estado":"confirmado","titular":"Yago Ceibo"},
+    {"id":"T0147","fecha":"2027-03-08","cancha":3,"desde":"10:30","hasta":"11:30","tipo":"del_dia","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0148","fecha":"2027-03-08","cancha":2,"desde":"11:00","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Franco Sauce"},
+    {"id":"T0149","fecha":"2027-03-08","cancha":2,"desde":"13:00","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Zenón Ombú"},
+    {"id":"T0150","fecha":"2027-03-08","cancha":1,"desde":"14:00","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Dante Hornero"},
+    {"id":"T0151","fecha":"2027-03-08","cancha":2,"desde":"14:30","hasta":"15:30","tipo":"del_dia","estado":"confirmado","titular":"Carla Algarrobo"},
+    {"id":"T0152","fecha":"2027-03-08","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Gael Aromo"},
+    {"id":"T0153","fecha":"2027-03-08","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0154","fecha":"2027-03-08","cancha":2,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Adrián Lapacho"},
+    {"id":"T0155","fecha":"2027-03-08","cancha":3,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Patricio Molle"},
+    {"id":"T0156","fecha":"2027-03-08","cancha":4,"desde":"18:00","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Axel Hornero"},
+    {"id":"T0157","fecha":"2027-03-08","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Hugo Calandria"},
+    {"id":"T0158","fecha":"2027-03-08","cancha":3,"desde":"19:00","hasta":"20:00","tipo":"del_dia","estado":"confirmado","titular":"Ismael Sauce"},
+    {"id":"T0159","fecha":"2027-03-08","cancha":1,"desde":"19:30","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Inés Espinillo"},
+    {"id":"T0160","fecha":"2027-03-08","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Brisa Tala"},
+    {"id":"T0161","fecha":"2027-03-08","cancha":2,"desde":"20:30","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0162","fecha":"2027-03-08","cancha":1,"desde":"21:00","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Yago Ceibo"},
+    {"id":"T0163","fecha":"2027-03-08","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0164","fecha":"2027-03-08","cancha":2,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Franco Sauce"},
+    {"id":"T0165","fecha":"2027-03-09","cancha":2,"desde":"09:00","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Darío Aromo"},
+    {"id":"T0166","fecha":"2027-03-09","cancha":2,"desde":"10:00","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Lautaro Algarrobo"},
+    {"id":"T0167","fecha":"2027-03-09","cancha":1,"desde":"12:00","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Darío Aromo"},
+    {"id":"T0168","fecha":"2027-03-09","cancha":2,"desde":"12:00","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Elías Quebracho"},
+    {"id":"T0169","fecha":"2027-03-09","cancha":4,"desde":"12:00","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Axel Hornero"},
+    {"id":"T0170","fecha":"2027-03-09","cancha":1,"desde":"13:00","hasta":"14:30","tipo":"del_dia","estado":"confirmado","titular":"Tania Aromo"},
+    {"id":"T0171","fecha":"2027-03-09","cancha":1,"desde":"14:30","hasta":"15:30","tipo":"del_dia","estado":"confirmado","titular":"Nahuel Tala"},
+    {"id":"T0172","fecha":"2027-03-09","cancha":3,"desde":"14:30","hasta":"16:00","tipo":"del_dia","estado":"confirmado","titular":"Mora Lapacho"},
+    {"id":"T0173","fecha":"2027-03-09","cancha":4,"desde":"15:30","hasta":"16:30","tipo":"del_dia","estado":"confirmado","titular":"Kiara Guayacán"},
+    {"id":"T0174","fecha":"2027-03-09","cancha":1,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Carla Algarrobo"},
+    {"id":"T0175","fecha":"2027-03-09","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Araucaria con Helena Tero"},
+    {"id":"T0176","fecha":"2027-03-09","cancha":2,"desde":"17:30","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Yago Ceibo"},
+    {"id":"T0177","fecha":"2027-03-09","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0178","fecha":"2027-03-09","cancha":4,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Pilar Hornero"},
+    {"id":"T0179","fecha":"2027-03-09","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0180","fecha":"2027-03-09","cancha":3,"desde":"19:00","hasta":"20:00","tipo":"del_dia","estado":"confirmado","titular":"Emma Tala"},
+    {"id":"T0181","fecha":"2027-03-09","cancha":1,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Teo Cardenal"},
+    {"id":"T0182","fecha":"2027-03-09","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Greta Molle"},
+    {"id":"T0183","fecha":"2027-03-09","cancha":4,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Zoe Algarrobo"},
+    {"id":"T0184","fecha":"2027-03-09","cancha":2,"desde":"21:00","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0185","fecha":"2027-03-09","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Bianca Timbó"},
+    {"id":"T0186","fecha":"2027-03-09","cancha":3,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Dante Hornero"},
+    {"id":"T0187","fecha":"2027-03-10","cancha":4,"desde":"08:00","hasta":"12:00","tipo":"fuera_de_servicio","estado":"confirmado","titular":"Mantenimiento"},
+    {"id":"T0188","fecha":"2027-03-10","cancha":3,"desde":"09:00","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Lautaro Algarrobo"},
+    {"id":"T0189","fecha":"2027-03-10","cancha":3,"desde":"12:00","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0190","fecha":"2027-03-10","cancha":4,"desde":"13:00","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Elías Quebracho"},
+    {"id":"T0191","fecha":"2027-03-10","cancha":1,"desde":"15:00","hasta":"16:30","tipo":"del_dia","estado":"confirmado","titular":"Hugo Calandria"},
+    {"id":"T0192","fecha":"2027-03-10","cancha":1,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Elías Quebracho"},
+    {"id":"T0193","fecha":"2027-03-10","cancha":3,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"cancelado","titular":"Manuel Chingolo"},
+    {"id":"T0194","fecha":"2027-03-10","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Ciro Ombú"},
+    {"id":"T0195","fecha":"2027-03-10","cancha":2,"desde":"17:30","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Joel Benteveo"},
+    {"id":"T0196","fecha":"2027-03-10","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Pehuén, grupo de adultos"},
+    {"id":"T0197","fecha":"2027-03-10","cancha":4,"desde":"18:30","hasta":"20:00","tipo":"del_dia","estado":"confirmado","titular":"Violeta Sauce"},
+    {"id":"T0198","fecha":"2027-03-10","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Xiomara Timbó"},
+    {"id":"T0199","fecha":"2027-03-10","cancha":1,"desde":"19:30","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Renata Quebracho"},
+    {"id":"T0200","fecha":"2027-03-10","cancha":2,"desde":"20:00","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Franco Sauce"},
+    {"id":"T0201","fecha":"2027-03-10","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Inés Espinillo"},
+    {"id":"T0202","fecha":"2027-03-10","cancha":4,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Abril Benteveo"},
+    {"id":"T0203","fecha":"2027-03-10","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Ambar Chingolo"},
+    {"id":"T0204","fecha":"2027-03-10","cancha":2,"desde":"21:30","hasta":"23:00","tipo":"del_dia","estado":"confirmado","titular":"Helena Tero"},
+    {"id":"T0205","fecha":"2027-03-10","cancha":3,"desde":"21:30","hasta":"23:00","tipo":"del_dia","estado":"confirmado","titular":"Pilar Hornero"},
+    {"id":"T0206","fecha":"2027-03-11","cancha":3,"desde":"09:30","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0207","fecha":"2027-03-11","cancha":4,"desde":"12:00","hasta":"13:00","tipo":"del_dia","estado":"cancelado","titular":"Patricio Molle"},
+    {"id":"T0208","fecha":"2027-03-11","cancha":2,"desde":"13:30","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Camilo Zorzal"},
+    {"id":"T0209","fecha":"2027-03-11","cancha":4,"desde":"13:30","hasta":"14:30","tipo":"del_dia","estado":"confirmado","titular":"Emir Calandria"},
+    {"id":"T0210","fecha":"2027-03-11","cancha":2,"desde":"15:30","hasta":"16:30","tipo":"del_dia","estado":"confirmado","titular":"Lautaro Algarrobo"},
+    {"id":"T0211","fecha":"2027-03-11","cancha":2,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Kevin Timbó"},
+    {"id":"T0212","fecha":"2027-03-11","cancha":3,"desde":"17:00","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Emma Tala"},
+    {"id":"T0213","fecha":"2027-03-11","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Araucaria con Kevin Timbó"},
+    {"id":"T0214","fecha":"2027-03-11","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0215","fecha":"2027-03-11","cancha":4,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Walter Lapacho"},
+    {"id":"T0216","fecha":"2027-03-11","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0217","fecha":"2027-03-11","cancha":1,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Sol Zorzal"},
+    {"id":"T0218","fecha":"2027-03-11","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0219","fecha":"2027-03-11","cancha":2,"desde":"21:00","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Ismael Sauce"},
+    {"id":"T0220","fecha":"2027-03-11","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Gael Aromo"},
+    {"id":"T0221","fecha":"2027-03-11","cancha":3,"desde":"21:30","hasta":"23:00","tipo":"del_dia","estado":"confirmado","titular":"Jazmín Cardenal"},
+    {"id":"T0222","fecha":"2027-03-12","cancha":2,"desde":"12:30","hasta":"13:30","tipo":"del_dia","estado":"confirmado","titular":"Nina Ceibo"},
+    {"id":"T0223","fecha":"2027-03-12","cancha":1,"desde":"13:30","hasta":"15:00","tipo":"del_dia","estado":"cancelado","titular":"Violeta Sauce"},
+    {"id":"T0224","fecha":"2027-03-12","cancha":3,"desde":"13:30","hasta":"14:30","tipo":"del_dia","estado":"cancelado","titular":"Renata Quebracho"},
+    {"id":"T0225","fecha":"2027-03-12","cancha":4,"desde":"14:30","hasta":"16:00","tipo":"del_dia","estado":"confirmado","titular":"Joel Benteveo"},
+    {"id":"T0226","fecha":"2027-03-12","cancha":3,"desde":"16:00","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Joel Benteveo"},
+    {"id":"T0227","fecha":"2027-03-12","cancha":3,"desde":"17:00","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0228","fecha":"2027-03-12","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Dante Hornero"},
+    {"id":"T0229","fecha":"2027-03-12","cancha":2,"desde":"17:30","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Zenón Ombú"},
+    {"id":"T0230","fecha":"2027-03-12","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Pehuén, grupo de adultos"},
+    {"id":"T0231","fecha":"2027-03-12","cancha":3,"desde":"18:30","hasta":"20:00","tipo":"del_dia","estado":"confirmado","titular":"Flora Espinillo"},
+    {"id":"T0232","fecha":"2027-03-12","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Nina Ceibo"},
+    {"id":"T0233","fecha":"2027-03-12","cancha":4,"desde":"19:00","hasta":"20:00","tipo":"del_dia","estado":"confirmado","titular":"Pilar Hornero"},
+    {"id":"T0234","fecha":"2027-03-12","cancha":1,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Kevin Timbó"},
+    {"id":"T0235","fecha":"2027-03-12","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0236","fecha":"2027-03-12","cancha":1,"desde":"20:30","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Emma Tala"},
+    {"id":"T0237","fecha":"2027-03-12","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0238","fecha":"2027-03-12","cancha":2,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Ramiro Tero"},
+    {"id":"T0239","fecha":"2027-03-12","cancha":3,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Jazmín Cardenal"},
+    {"id":"T0240","fecha":"2027-03-13","cancha":1,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Ciro Ombú"},
+    {"id":"T0241","fecha":"2027-03-13","cancha":4,"desde":"08:30","hasta":"09:30","tipo":"del_dia","estado":"confirmado","titular":"Elisa Tero"},
+    {"id":"T0242","fecha":"2027-03-13","cancha":1,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Volea vs Drop"},
+    {"id":"T0243","fecha":"2027-03-13","cancha":2,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Volea vs Drop"},
+    {"id":"T0244","fecha":"2027-03-13","cancha":3,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Volea vs Drop"},
+    {"id":"T0245","fecha":"2027-03-13","cancha":1,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Slice vs Revés"},
+    {"id":"T0246","fecha":"2027-03-13","cancha":2,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Slice vs Revés"},
+    {"id":"T0247","fecha":"2027-03-13","cancha":3,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Slice vs Revés"},
+    {"id":"T0248","fecha":"2027-03-13","cancha":4,"desde":"10:30","hasta":"11:30","tipo":"del_dia","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0249","fecha":"2027-03-13","cancha":4,"desde":"11:30","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Fausto Zorzal"},
+    {"id":"T0250","fecha":"2027-03-13","cancha":1,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Passing vs Globo"},
+    {"id":"T0251","fecha":"2027-03-13","cancha":2,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Passing vs Globo"},
+    {"id":"T0252","fecha":"2027-03-13","cancha":3,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Passing vs Globo"},
+    {"id":"T0253","fecha":"2027-03-13","cancha":1,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Volea vs Drop"},
+    {"id":"T0254","fecha":"2027-03-13","cancha":2,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Volea vs Drop"},
+    {"id":"T0255","fecha":"2027-03-13","cancha":3,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Volea vs Drop"},
+    {"id":"T0256","fecha":"2027-03-13","cancha":1,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Slice vs Revés"},
+    {"id":"T0257","fecha":"2027-03-13","cancha":2,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Slice vs Revés"},
+    {"id":"T0258","fecha":"2027-03-13","cancha":3,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Slice vs Revés"},
+    {"id":"T0259","fecha":"2027-03-13","cancha":1,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Passing vs Globo"},
+    {"id":"T0260","fecha":"2027-03-13","cancha":2,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Passing vs Globo"},
+    {"id":"T0261","fecha":"2027-03-13","cancha":3,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Passing vs Globo"},
+    {"id":"T0262","fecha":"2027-03-14","cancha":1,"desde":"09:00","hasta":"10:30","tipo":"torneo","estado":"confirmado","titular":"Caballeros Primera, semifinal: Kevin Timbó vs Ismael Sauce"},
+    {"id":"T0263","fecha":"2027-03-14","cancha":2,"desde":"09:00","hasta":"10:30","tipo":"torneo","estado":"confirmado","titular":"Caballeros Primera, semifinal: Adrián Lapacho vs Hugo Calandria"},
+    {"id":"T0264","fecha":"2027-03-14","cancha":3,"desde":"09:00","hasta":"10:30","tipo":"torneo","estado":"confirmado","titular":"Damas Primera, semifinal: Jazmín Cardenal vs Lola Tacuara"},
+    {"id":"T0265","fecha":"2027-03-14","cancha":4,"desde":"09:00","hasta":"10:30","tipo":"torneo","estado":"confirmado","titular":"Damas Primera, semifinal: Inés Espinillo vs Helena Tero"},
+    {"id":"T0266","fecha":"2027-03-14","cancha":1,"desde":"10:30","hasta":"11:30","tipo":"del_dia","estado":"confirmado","titular":"Patricio Molle"},
+    {"id":"T0267","fecha":"2027-03-14","cancha":3,"desde":"10:30","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Nina Ceibo"},
+    {"id":"T0268","fecha":"2027-03-14","cancha":4,"desde":"10:30","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Jazmín Cardenal"},
+    {"id":"T0269","fecha":"2027-03-14","cancha":2,"desde":"11:30","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Elías Quebracho"},
+    {"id":"T0270","fecha":"2027-03-14","cancha":1,"desde":"12:00","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Helena Tero"},
+    {"id":"T0271","fecha":"2027-03-14","cancha":3,"desde":"12:30","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Zenón Ombú"},
+    {"id":"T0272","fecha":"2027-03-14","cancha":2,"desde":"13:00","hasta":"14:30","tipo":"del_dia","estado":"confirmado","titular":"Darío Aromo"},
+    {"id":"T0273","fecha":"2027-03-14","cancha":1,"desde":"13:30","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Renata Quebracho"},
+    {"id":"T0274","fecha":"2027-03-14","cancha":4,"desde":"15:00","hasta":"16:00","tipo":"del_dia","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0275","fecha":"2027-03-14","cancha":2,"desde":"16:30","hasta":"17:30","tipo":"del_dia","estado":"confirmado","titular":"Dafne Molle"},
+    {"id":"T0276","fecha":"2027-03-14","cancha":1,"desde":"17:30","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Olivia Ombú"},
+    {"id":"T0277","fecha":"2027-03-15","cancha":2,"desde":"09:00","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Xiomara Timbó"},
+    {"id":"T0278","fecha":"2027-03-15","cancha":3,"desde":"10:30","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Jazmín Cardenal"},
+    {"id":"T0279","fecha":"2027-03-15","cancha":1,"desde":"13:30","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Uma Calandria"},
+    {"id":"T0280","fecha":"2027-03-15","cancha":3,"desde":"14:30","hasta":"16:00","tipo":"del_dia","estado":"confirmado","titular":"Ciro Ombú"},
+    {"id":"T0281","fecha":"2027-03-15","cancha":1,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Joel Benteveo"},
+    {"id":"T0282","fecha":"2027-03-15","cancha":2,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Manuel Chingolo"},
+    {"id":"T0283","fecha":"2027-03-15","cancha":3,"desde":"17:00","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Xiomara Timbó"},
+    {"id":"T0284","fecha":"2027-03-15","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Gael Aromo"},
+    {"id":"T0285","fecha":"2027-03-15","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0286","fecha":"2027-03-15","cancha":2,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Bruno Ceibo"},
+    {"id":"T0287","fecha":"2027-03-15","cancha":4,"desde":"18:00","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Uma Calandria"},
+    {"id":"T0288","fecha":"2027-03-15","cancha":3,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Ismael Sauce"},
+    {"id":"T0289","fecha":"2027-03-15","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"liberado","titular":"Hugo Calandria"},
+    {"id":"T0290","fecha":"2027-03-15","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"del_dia","estado":"confirmado","titular":"Nahuel Tala"},
+    {"id":"T0291","fecha":"2027-03-15","cancha":1,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Darío Aromo"},
+    {"id":"T0292","fecha":"2027-03-15","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"liberado","titular":"Brisa Tala"},
+    {"id":"T0293","fecha":"2027-03-15","cancha":3,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Emma Tala"},
+    {"id":"T0294","fecha":"2027-03-15","cancha":4,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Walter Lapacho"},
+    {"id":"T0295","fecha":"2027-03-15","cancha":2,"desde":"20:30","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Helena Tero"},
+    {"id":"T0296","fecha":"2027-03-15","cancha":1,"desde":"21:00","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Adrián Lapacho"},
+    {"id":"T0297","fecha":"2027-03-15","cancha":3,"desde":"21:00","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Zenón Ombú"},
+    {"id":"T0298","fecha":"2027-03-15","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0299","fecha":"2027-03-15","cancha":2,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Flora Espinillo"},
+    {"id":"T0300","fecha":"2027-03-16","cancha":4,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Ciro Ombú"},
+    {"id":"T0301","fecha":"2027-03-16","cancha":2,"desde":"09:00","hasta":"10:30","tipo":"del_dia","estado":"confirmado","titular":"Oliverio Jilguero"},
+    {"id":"T0302","fecha":"2027-03-16","cancha":4,"desde":"09:30","hasta":"10:30","tipo":"del_dia","estado":"confirmado","titular":"Pilar Hornero"},
+    {"id":"T0303","fecha":"2027-03-16","cancha":3,"desde":"10:00","hasta":"11:30","tipo":"del_dia","estado":"confirmado","titular":"Olivia Ombú"},
+    {"id":"T0304","fecha":"2027-03-16","cancha":2,"desde":"13:00","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Darío Aromo"},
+    {"id":"T0305","fecha":"2027-03-16","cancha":3,"desde":"14:30","hasta":"15:30","tipo":"del_dia","estado":"confirmado","titular":"Camilo Zorzal"},
+    {"id":"T0306","fecha":"2027-03-16","cancha":1,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Jazmín Cardenal"},
+    {"id":"T0307","fecha":"2027-03-16","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Araucaria con Helena Tero"},
+    {"id":"T0308","fecha":"2027-03-16","cancha":3,"desde":"17:30","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Ismael Sauce"},
+    {"id":"T0309","fecha":"2027-03-16","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0310","fecha":"2027-03-16","cancha":4,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Pilar Hornero"},
+    {"id":"T0311","fecha":"2027-03-16","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0312","fecha":"2027-03-16","cancha":1,"desde":"20:00","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Mora Lapacho"},
+    {"id":"T0313","fecha":"2027-03-16","cancha":2,"desde":"20:00","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Carla Algarrobo"},
+    {"id":"T0314","fecha":"2027-03-16","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Greta Molle"},
+    {"id":"T0315","fecha":"2027-03-16","cancha":4,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Dafne Molle"},
+    {"id":"T0316","fecha":"2027-03-16","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Bianca Timbó"},
+    {"id":"T0317","fecha":"2027-03-16","cancha":2,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Nina Ceibo"},
+    {"id":"T0318","fecha":"2027-03-16","cancha":3,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Manuel Chingolo"},
+    {"id":"T0319","fecha":"2027-03-17","cancha":4,"desde":"09:00","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Hugo Calandria"},
+    {"id":"T0320","fecha":"2027-03-17","cancha":1,"desde":"09:30","hasta":"10:30","tipo":"del_dia","estado":"confirmado","titular":"Celeste Jilguero"},
+    {"id":"T0321","fecha":"2027-03-17","cancha":3,"desde":"10:30","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Kevin Timbó"},
+    {"id":"T0322","fecha":"2027-03-17","cancha":2,"desde":"15:00","hasta":"16:00","tipo":"del_dia","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0323","fecha":"2027-03-17","cancha":3,"desde":"16:00","hasta":"17:30","tipo":"del_dia","estado":"confirmado","titular":"Olivia Ombú"},
+    {"id":"T0324","fecha":"2027-03-17","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Ciro Ombú"},
+    {"id":"T0325","fecha":"2027-03-17","cancha":2,"desde":"17:30","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Kiara Guayacán"},
+    {"id":"T0326","fecha":"2027-03-17","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Pehuén, grupo de adultos"},
+    {"id":"T0327","fecha":"2027-03-17","cancha":3,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Teo Cardenal"},
+    {"id":"T0328","fecha":"2027-03-17","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Xiomara Timbó"},
+    {"id":"T0329","fecha":"2027-03-17","cancha":3,"desde":"19:00","hasta":"20:00","tipo":"del_dia","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0330","fecha":"2027-03-17","cancha":1,"desde":"19:30","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Patricio Molle"},
+    {"id":"T0331","fecha":"2027-03-17","cancha":4,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Darío Aromo"},
+    {"id":"T0332","fecha":"2027-03-17","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"liberado","titular":"Inés Espinillo"},
+    {"id":"T0333","fecha":"2027-03-17","cancha":3,"desde":"20:30","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Axel Hornero"},
+    {"id":"T0334","fecha":"2027-03-17","cancha":1,"desde":"21:00","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Ambar Chingolo"},
+    {"id":"T0335","fecha":"2027-03-17","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Ambar Chingolo"},
+    {"id":"T0336","fecha":"2027-03-17","cancha":2,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Zoe Algarrobo"},
+    {"id":"T0337","fecha":"2027-03-18","cancha":2,"desde":"10:00","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Fausto Zorzal"},
+    {"id":"T0338","fecha":"2027-03-18","cancha":3,"desde":"13:00","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Renata Quebracho"},
+    {"id":"T0339","fecha":"2027-03-18","cancha":4,"desde":"14:30","hasta":"16:00","tipo":"del_dia","estado":"confirmado","titular":"Nahuel Tala"},
+    {"id":"T0340","fecha":"2027-03-18","cancha":1,"desde":"15:00","hasta":"16:00","tipo":"del_dia","estado":"confirmado","titular":"Uma Calandria"},
+    {"id":"T0341","fecha":"2027-03-18","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Araucaria con Kevin Timbó"},
+    {"id":"T0342","fecha":"2027-03-18","cancha":3,"desde":"17:30","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Lola Tacuara"},
+    {"id":"T0343","fecha":"2027-03-18","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0344","fecha":"2027-03-18","cancha":4,"desde":"18:00","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Greta Molle"},
+    {"id":"T0345","fecha":"2027-03-18","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0346","fecha":"2027-03-18","cancha":1,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Nina Ceibo"},
+    {"id":"T0347","fecha":"2027-03-18","cancha":4,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Jazmín Cardenal"},
+    {"id":"T0348","fecha":"2027-03-18","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0349","fecha":"2027-03-18","cancha":2,"desde":"20:30","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Jazmín Cardenal"},
+    {"id":"T0350","fecha":"2027-03-18","cancha":1,"desde":"21:00","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Inés Espinillo"},
+    {"id":"T0351","fecha":"2027-03-18","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Gael Aromo"},
+    {"id":"T0352","fecha":"2027-03-18","cancha":2,"desde":"21:30","hasta":"23:00","tipo":"del_dia","estado":"confirmado","titular":"Zoe Algarrobo"},
+    {"id":"T0353","fecha":"2027-03-19","cancha":3,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Nina Ceibo"},
+    {"id":"T0354","fecha":"2027-03-19","cancha":1,"desde":"09:00","hasta":"10:30","tipo":"del_dia","estado":"confirmado","titular":"Gael Aromo"},
+    {"id":"T0355","fecha":"2027-03-19","cancha":2,"desde":"09:30","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Oliverio Jilguero"},
+    {"id":"T0356","fecha":"2027-03-19","cancha":3,"desde":"10:00","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0357","fecha":"2027-03-19","cancha":1,"desde":"15:00","hasta":"16:30","tipo":"del_dia","estado":"confirmado","titular":"Zoe Algarrobo"},
+    {"id":"T0358","fecha":"2027-03-19","cancha":1,"desde":"16:30","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Elías Quebracho"},
+    {"id":"T0359","fecha":"2027-03-19","cancha":3,"desde":"16:30","hasta":"17:30","tipo":"del_dia","estado":"cancelado","titular":"Elisa Tero"},
+    {"id":"T0360","fecha":"2027-03-19","cancha":2,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Lautaro Algarrobo"},
+    {"id":"T0361","fecha":"2027-03-19","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Dante Hornero"},
+    {"id":"T0362","fecha":"2027-03-19","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Pehuén, grupo de adultos"},
+    {"id":"T0363","fecha":"2027-03-19","cancha":4,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0364","fecha":"2027-03-19","cancha":3,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Emma Tala"},
+    {"id":"T0365","fecha":"2027-03-19","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"liberado","titular":"Nina Ceibo"},
+    {"id":"T0366","fecha":"2027-03-19","cancha":2,"desde":"19:00","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Lola Tacuara"},
+    {"id":"T0367","fecha":"2027-03-19","cancha":4,"desde":"19:00","hasta":"20:00","tipo":"del_dia","estado":"confirmado","titular":"Dafne Molle"},
+    {"id":"T0368","fecha":"2027-03-19","cancha":1,"desde":"20:00","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Elías Quebracho"},
+    {"id":"T0369","fecha":"2027-03-19","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0370","fecha":"2027-03-19","cancha":2,"desde":"20:30","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Xiomara Timbó"},
+    {"id":"T0371","fecha":"2027-03-19","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0372","fecha":"2027-03-19","cancha":2,"desde":"21:30","hasta":"23:00","tipo":"del_dia","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0373","fecha":"2027-03-19","cancha":3,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0374","fecha":"2027-03-20","cancha":3,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Elías Quebracho"},
+    {"id":"T0375","fecha":"2027-03-20","cancha":4,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Inés Espinillo"},
+    {"id":"T0376","fecha":"2027-03-20","cancha":1,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Drop vs Slice"},
+    {"id":"T0377","fecha":"2027-03-20","cancha":2,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Drop vs Slice"},
+    {"id":"T0378","fecha":"2027-03-20","cancha":3,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Drop vs Slice"},
+    {"id":"T0379","fecha":"2027-03-20","cancha":1,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Volea vs Globo"},
+    {"id":"T0380","fecha":"2027-03-20","cancha":2,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Volea vs Globo"},
+    {"id":"T0381","fecha":"2027-03-20","cancha":3,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Volea vs Globo"},
+    {"id":"T0382","fecha":"2027-03-20","cancha":4,"desde":"10:30","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Elías Quebracho"},
+    {"id":"T0383","fecha":"2027-03-20","cancha":1,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Passing vs Revés"},
+    {"id":"T0384","fecha":"2027-03-20","cancha":2,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Passing vs Revés"},
+    {"id":"T0385","fecha":"2027-03-20","cancha":3,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Passing vs Revés"},
+    {"id":"T0386","fecha":"2027-03-20","cancha":1,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Drop vs Slice"},
+    {"id":"T0387","fecha":"2027-03-20","cancha":2,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Drop vs Slice"},
+    {"id":"T0388","fecha":"2027-03-20","cancha":3,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Drop vs Slice"},
+    {"id":"T0389","fecha":"2027-03-20","cancha":1,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Volea vs Globo"},
+    {"id":"T0390","fecha":"2027-03-20","cancha":2,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Volea vs Globo"},
+    {"id":"T0391","fecha":"2027-03-20","cancha":3,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Volea vs Globo"},
+    {"id":"T0392","fecha":"2027-03-20","cancha":4,"desde":"15:30","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Uma Calandria"},
+    {"id":"T0393","fecha":"2027-03-20","cancha":1,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Passing vs Revés"},
+    {"id":"T0394","fecha":"2027-03-20","cancha":2,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Passing vs Revés"},
+    {"id":"T0395","fecha":"2027-03-20","cancha":3,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Passing vs Revés"},
+    {"id":"T0396","fecha":"2027-03-20","cancha":2,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Celeste Jilguero"},
+    {"id":"T0397","fecha":"2027-03-20","cancha":4,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Manuel Chingolo"},
+    {"id":"T0398","fecha":"2027-03-21","cancha":4,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Tania Aromo"},
+    {"id":"T0399","fecha":"2027-03-21","cancha":1,"desde":"09:00","hasta":"10:30","tipo":"torneo","estado":"confirmado","titular":"Caballeros Primera, final: Kevin Timbó vs Adrián Lapacho"},
+    {"id":"T0400","fecha":"2027-03-21","cancha":2,"desde":"09:00","hasta":"10:30","tipo":"torneo","estado":"confirmado","titular":"Damas Primera, final: Lola Tacuara vs Inés Espinillo"},
+    {"id":"T0401","fecha":"2027-03-21","cancha":3,"desde":"09:00","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0402","fecha":"2027-03-21","cancha":3,"desde":"10:00","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Nahuel Tala"},
+    {"id":"T0403","fecha":"2027-03-21","cancha":2,"desde":"10:30","hasta":"11:30","tipo":"del_dia","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0404","fecha":"2027-03-21","cancha":4,"desde":"10:30","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Greta Molle"},
+    {"id":"T0405","fecha":"2027-03-21","cancha":1,"desde":"11:00","hasta":"12:30","tipo":"del_dia","estado":"confirmado","titular":"Elisa Tero"},
+    {"id":"T0406","fecha":"2027-03-21","cancha":3,"desde":"11:00","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0407","fecha":"2027-03-21","cancha":2,"desde":"11:30","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Kevin Timbó"},
+    {"id":"T0408","fecha":"2027-03-21","cancha":4,"desde":"12:00","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Adrián Lapacho"},
+    {"id":"T0409","fecha":"2027-03-21","cancha":1,"desde":"12:30","hasta":"13:30","tipo":"del_dia","estado":"confirmado","titular":"Ciro Ombú"},
+    {"id":"T0410","fecha":"2027-03-21","cancha":4,"desde":"13:00","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Kiara Guayacán"},
+    {"id":"T0411","fecha":"2027-03-21","cancha":3,"desde":"14:00","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Manuel Chingolo"},
+    {"id":"T0412","fecha":"2027-03-21","cancha":2,"desde":"16:00","hasta":"17:30","tipo":"del_dia","estado":"confirmado","titular":"Pilar Hornero"},
+    {"id":"T0413","fecha":"2027-03-21","cancha":4,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Xiomara Timbó"},
+    {"id":"T0414","fecha":"2027-03-22","cancha":2,"desde":"09:30","hasta":"10:30","tipo":"del_dia","estado":"confirmado","titular":"Elías Quebracho"},
+    {"id":"T0415","fecha":"2027-03-22","cancha":2,"desde":"11:00","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Elisa Tero"},
+    {"id":"T0416","fecha":"2027-03-22","cancha":1,"desde":"13:00","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Yago Ceibo"},
+    {"id":"T0417","fecha":"2027-03-22","cancha":1,"desde":"14:00","hasta":"15:30","tipo":"del_dia","estado":"confirmado","titular":"Uma Calandria"},
+    {"id":"T0418","fecha":"2027-03-22","cancha":2,"desde":"14:00","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Nina Ceibo"},
+    {"id":"T0419","fecha":"2027-03-22","cancha":1,"desde":"16:00","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Greta Molle"},
+    {"id":"T0420","fecha":"2027-03-22","cancha":2,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Uma Calandria"},
+    {"id":"T0421","fecha":"2027-03-22","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Gael Aromo"},
+    {"id":"T0422","fecha":"2027-03-22","cancha":3,"desde":"17:30","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Violeta Sauce"},
+    {"id":"T0423","fecha":"2027-03-22","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0424","fecha":"2027-03-22","cancha":4,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Wanda Benteveo"},
+    {"id":"T0425","fecha":"2027-03-22","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Hugo Calandria"},
+    {"id":"T0426","fecha":"2027-03-22","cancha":4,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Dante Hornero"},
+    {"id":"T0427","fecha":"2027-03-22","cancha":1,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Flora Espinillo"},
+    {"id":"T0428","fecha":"2027-03-22","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Brisa Tala"},
+    {"id":"T0429","fecha":"2027-03-22","cancha":2,"desde":"20:30","hasta":"22:00","tipo":"del_dia","estado":"cancelado","titular":"Ciro Ombú"},
+    {"id":"T0430","fecha":"2027-03-22","cancha":1,"desde":"21:00","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Axel Hornero"},
+    {"id":"T0431","fecha":"2027-03-22","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0432","fecha":"2027-03-22","cancha":3,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Axel Hornero"},
+    {"id":"T0433","fecha":"2027-03-23","cancha":2,"desde":"08:30","hasta":"09:30","tipo":"del_dia","estado":"confirmado","titular":"Kevin Timbó"},
+    {"id":"T0434","fecha":"2027-03-23","cancha":4,"desde":"10:00","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Oliverio Jilguero"},
+    {"id":"T0435","fecha":"2027-03-23","cancha":1,"desde":"10:30","hasta":"11:30","tipo":"del_dia","estado":"confirmado","titular":"Gael Aromo"},
+    {"id":"T0436","fecha":"2027-03-23","cancha":4,"desde":"13:00","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Dante Hornero"},
+    {"id":"T0437","fecha":"2027-03-23","cancha":2,"desde":"13:30","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Darío Aromo"},
+    {"id":"T0438","fecha":"2027-03-23","cancha":4,"desde":"15:30","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Bianca Timbó"},
+    {"id":"T0439","fecha":"2027-03-23","cancha":1,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Benicio Quebracho"},
+    {"id":"T0440","fecha":"2027-03-23","cancha":2,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Adrián Lapacho"},
+    {"id":"T0441","fecha":"2027-03-23","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Araucaria con Helena Tero"},
+    {"id":"T0442","fecha":"2027-03-23","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0443","fecha":"2027-03-23","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0444","fecha":"2027-03-23","cancha":1,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0445","fecha":"2027-03-23","cancha":3,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Sol Zorzal"},
+    {"id":"T0446","fecha":"2027-03-23","cancha":2,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Mora Lapacho"},
+    {"id":"T0447","fecha":"2027-03-23","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"liberado","titular":"Greta Molle"},
+    {"id":"T0448","fecha":"2027-03-23","cancha":4,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"cancelado","titular":"Adrián Lapacho"},
+    {"id":"T0449","fecha":"2027-03-23","cancha":3,"desde":"20:30","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Celeste Jilguero"},
+    {"id":"T0450","fecha":"2027-03-23","cancha":2,"desde":"21:00","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Joel Benteveo"},
+    {"id":"T0451","fecha":"2027-03-23","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Bianca Timbó"},
+    {"id":"T0452","fecha":"2027-03-23","cancha":1,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"cancelado","titular":"Xiomara Timbó"},
+    {"id":"T0453","fecha":"2027-03-24","cancha":4,"desde":"11:00","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Ramiro Tero"},
+    {"id":"T0454","fecha":"2027-03-24","cancha":2,"desde":"13:00","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Abril Benteveo"},
+    {"id":"T0455","fecha":"2027-03-24","cancha":3,"desde":"14:30","hasta":"16:00","tipo":"del_dia","estado":"confirmado","titular":"Oliverio Jilguero"},
+    {"id":"T0456","fecha":"2027-03-24","cancha":1,"desde":"15:00","hasta":"16:00","tipo":"del_dia","estado":"confirmado","titular":"Emma Tala"},
+    {"id":"T0457","fecha":"2027-03-24","cancha":1,"desde":"16:00","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Tania Aromo"},
+    {"id":"T0458","fecha":"2027-03-24","cancha":3,"desde":"16:00","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0459","fecha":"2027-03-24","cancha":2,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Manuel Chingolo"},
+    {"id":"T0460","fecha":"2027-03-24","cancha":3,"desde":"17:00","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Walter Lapacho"},
+    {"id":"T0461","fecha":"2027-03-24","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Ciro Ombú"},
+    {"id":"T0462","fecha":"2027-03-24","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Pehuén, grupo de adultos"},
+    {"id":"T0463","fecha":"2027-03-24","cancha":4,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Joel Benteveo"},
+    {"id":"T0464","fecha":"2027-03-24","cancha":3,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Zenón Ombú"},
+    {"id":"T0465","fecha":"2027-03-24","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Xiomara Timbó"},
+    {"id":"T0466","fecha":"2027-03-24","cancha":4,"desde":"19:30","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Manuel Chingolo"},
+    {"id":"T0467","fecha":"2027-03-24","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Inés Espinillo"},
+    {"id":"T0468","fecha":"2027-03-24","cancha":1,"desde":"21:00","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Teo Cardenal"},
+    {"id":"T0469","fecha":"2027-03-24","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Ambar Chingolo"},
+    {"id":"T0470","fecha":"2027-03-24","cancha":3,"desde":"21:30","hasta":"23:00","tipo":"del_dia","estado":"confirmado","titular":"Franco Sauce"},
+    {"id":"T0471","fecha":"2027-03-25","cancha":3,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Nahuel Tala"},
+    {"id":"T0472","fecha":"2027-03-25","cancha":2,"desde":"12:30","hasta":"13:30","tipo":"del_dia","estado":"confirmado","titular":"Fausto Zorzal"},
+    {"id":"T0473","fecha":"2027-03-25","cancha":3,"desde":"12:30","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Elisa Tero"},
+    {"id":"T0474","fecha":"2027-03-25","cancha":3,"desde":"14:00","hasta":"15:30","tipo":"del_dia","estado":"confirmado","titular":"Fausto Zorzal"},
+    {"id":"T0475","fecha":"2027-03-25","cancha":4,"desde":"15:00","hasta":"16:30","tipo":"del_dia","estado":"confirmado","titular":"Dante Hornero"},
+    {"id":"T0476","fecha":"2027-03-25","cancha":3,"desde":"15:30","hasta":"16:30","tipo":"del_dia","estado":"confirmado","titular":"Abril Benteveo"},
+    {"id":"T0477","fecha":"2027-03-25","cancha":1,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Bruno Ceibo"},
+    {"id":"T0478","fecha":"2027-03-25","cancha":2,"desde":"17:00","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Inés Espinillo"},
+    {"id":"T0479","fecha":"2027-03-25","cancha":3,"desde":"17:00","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Emma Tala"},
+    {"id":"T0480","fecha":"2027-03-25","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Araucaria con Kevin Timbó"},
+    {"id":"T0481","fecha":"2027-03-25","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0482","fecha":"2027-03-25","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0483","fecha":"2027-03-25","cancha":4,"desde":"19:00","hasta":"20:00","tipo":"del_dia","estado":"confirmado","titular":"Tania Aromo"},
+    {"id":"T0484","fecha":"2027-03-25","cancha":1,"desde":"19:30","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Fausto Zorzal"},
+    {"id":"T0485","fecha":"2027-03-25","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0486","fecha":"2027-03-25","cancha":2,"desde":"20:30","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Nina Ceibo"},
+    {"id":"T0487","fecha":"2027-03-25","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Gael Aromo"},
+    {"id":"T0488","fecha":"2027-03-25","cancha":3,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Inés Espinillo"},
+    {"id":"T0489","fecha":"2027-03-26","cancha":4,"desde":"09:30","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Dafne Molle"},
+    {"id":"T0490","fecha":"2027-03-26","cancha":3,"desde":"10:30","hasta":"12:00","tipo":"del_dia","estado":"cancelado","titular":"Elisa Tero"},
+    {"id":"T0491","fecha":"2027-03-26","cancha":2,"desde":"12:00","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Ciro Ombú"},
+    {"id":"T0492","fecha":"2027-03-26","cancha":3,"desde":"12:00","hasta":"13:30","tipo":"del_dia","estado":"confirmado","titular":"Axel Hornero"},
+    {"id":"T0493","fecha":"2027-03-26","cancha":3,"desde":"15:30","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Violeta Sauce"},
+    {"id":"T0494","fecha":"2027-03-26","cancha":1,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Dafne Molle"},
+    {"id":"T0495","fecha":"2027-03-26","cancha":2,"desde":"17:00","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Flora Espinillo"},
+    {"id":"T0496","fecha":"2027-03-26","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Dante Hornero"},
+    {"id":"T0497","fecha":"2027-03-26","cancha":3,"desde":"17:30","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Bianca Timbó"},
+    {"id":"T0498","fecha":"2027-03-26","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Pehuén, grupo de adultos"},
+    {"id":"T0499","fecha":"2027-03-26","cancha":3,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0500","fecha":"2027-03-26","cancha":4,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Helena Tero"},
+    {"id":"T0501","fecha":"2027-03-26","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Nina Ceibo"},
+    {"id":"T0502","fecha":"2027-03-26","cancha":4,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Darío Aromo"},
+    {"id":"T0503","fecha":"2027-03-26","cancha":2,"desde":"20:00","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Tania Aromo"},
+    {"id":"T0504","fecha":"2027-03-26","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0505","fecha":"2027-03-26","cancha":1,"desde":"20:30","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Xiomara Timbó"},
+    {"id":"T0506","fecha":"2027-03-26","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0507","fecha":"2027-03-26","cancha":1,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0508","fecha":"2027-03-26","cancha":2,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Lautaro Algarrobo"},
+    {"id":"T0509","fecha":"2027-03-27","cancha":4,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Ciro Ombú"},
+    {"id":"T0510","fecha":"2027-03-27","cancha":1,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Globo vs Drop"},
+    {"id":"T0511","fecha":"2027-03-27","cancha":2,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Globo vs Drop"},
+    {"id":"T0512","fecha":"2027-03-27","cancha":3,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Globo vs Drop"},
+    {"id":"T0513","fecha":"2027-03-27","cancha":4,"desde":"09:00","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Greta Molle"},
+    {"id":"T0514","fecha":"2027-03-27","cancha":1,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Passing vs Slice"},
+    {"id":"T0515","fecha":"2027-03-27","cancha":2,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Passing vs Slice"},
+    {"id":"T0516","fecha":"2027-03-27","cancha":3,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Passing vs Slice"},
+    {"id":"T0517","fecha":"2027-03-27","cancha":4,"desde":"11:30","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Ismael Sauce"},
+    {"id":"T0518","fecha":"2027-03-27","cancha":1,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Volea vs Revés"},
+    {"id":"T0519","fecha":"2027-03-27","cancha":2,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Volea vs Revés"},
+    {"id":"T0520","fecha":"2027-03-27","cancha":3,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Volea vs Revés"},
+    {"id":"T0521","fecha":"2027-03-27","cancha":1,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Globo vs Drop"},
+    {"id":"T0522","fecha":"2027-03-27","cancha":2,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Globo vs Drop"},
+    {"id":"T0523","fecha":"2027-03-27","cancha":3,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Globo vs Drop"},
+    {"id":"T0524","fecha":"2027-03-27","cancha":1,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Passing vs Slice"},
+    {"id":"T0525","fecha":"2027-03-27","cancha":2,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Passing vs Slice"},
+    {"id":"T0526","fecha":"2027-03-27","cancha":3,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Passing vs Slice"},
+    {"id":"T0527","fecha":"2027-03-27","cancha":1,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Volea vs Revés"},
+    {"id":"T0528","fecha":"2027-03-27","cancha":2,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Volea vs Revés"},
+    {"id":"T0529","fecha":"2027-03-27","cancha":3,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Volea vs Revés"},
+    {"id":"T0530","fecha":"2027-03-28","cancha":1,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Dante Hornero"},
+    {"id":"T0531","fecha":"2027-03-28","cancha":2,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"cancelado","titular":"Walter Lapacho"},
+    {"id":"T0532","fecha":"2027-03-28","cancha":3,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Brisa Tala"},
+    {"id":"T0533","fecha":"2027-03-28","cancha":4,"desde":"08:00","hasta":"09:30","tipo":"del_dia","estado":"confirmado","titular":"Ismael Sauce"},
+    {"id":"T0534","fecha":"2027-03-28","cancha":2,"desde":"09:00","hasta":"10:30","tipo":"del_dia","estado":"confirmado","titular":"Benicio Quebracho"},
+    {"id":"T0535","fecha":"2027-03-28","cancha":3,"desde":"09:00","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Jazmín Cardenal"},
+    {"id":"T0536","fecha":"2027-03-28","cancha":1,"desde":"09:30","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Pilar Hornero"},
+    {"id":"T0537","fecha":"2027-03-28","cancha":4,"desde":"09:30","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Violeta Sauce"},
+    {"id":"T0538","fecha":"2027-03-28","cancha":3,"desde":"10:00","hasta":"11:30","tipo":"del_dia","estado":"confirmado","titular":"Fausto Zorzal"},
+    {"id":"T0539","fecha":"2027-03-28","cancha":1,"desde":"11:00","hasta":"12:30","tipo":"del_dia","estado":"confirmado","titular":"Manuel Chingolo"},
+    {"id":"T0540","fecha":"2027-03-28","cancha":2,"desde":"11:30","hasta":"12:30","tipo":"del_dia","estado":"confirmado","titular":"Darío Aromo"},
+    {"id":"T0541","fecha":"2027-03-28","cancha":3,"desde":"12:00","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Elisa Tero"},
+    {"id":"T0542","fecha":"2027-03-28","cancha":1,"desde":"12:30","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0543","fecha":"2027-03-28","cancha":2,"desde":"12:30","hasta":"13:30","tipo":"del_dia","estado":"confirmado","titular":"Ciro Ombú"},
+    {"id":"T0544","fecha":"2027-03-28","cancha":4,"desde":"12:30","hasta":"13:30","tipo":"del_dia","estado":"confirmado","titular":"Violeta Sauce"},
+    {"id":"T0545","fecha":"2027-03-28","cancha":4,"desde":"15:00","hasta":"16:30","tipo":"del_dia","estado":"confirmado","titular":"Abril Benteveo"},
+    {"id":"T0546","fecha":"2027-03-28","cancha":2,"desde":"17:00","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Helena Tero"},
+    {"id":"T0547","fecha":"2027-03-28","cancha":3,"desde":"19:00","hasta":"20:00","tipo":"del_dia","estado":"confirmado","titular":"Zoe Algarrobo"},
+    {"id":"T0548","fecha":"2027-03-29","cancha":4,"desde":"08:30","hasta":"10:00","tipo":"del_dia","estado":"cancelado","titular":"Delfina Chingolo"},
+    {"id":"T0549","fecha":"2027-03-29","cancha":2,"desde":"09:30","hasta":"10:30","tipo":"del_dia","estado":"confirmado","titular":"Camilo Zorzal"},
+    {"id":"T0550","fecha":"2027-03-29","cancha":3,"desde":"09:30","hasta":"10:30","tipo":"del_dia","estado":"confirmado","titular":"Bianca Timbó"},
+    {"id":"T0551","fecha":"2027-03-29","cancha":1,"desde":"11:00","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Kiara Guayacán"},
+    {"id":"T0552","fecha":"2027-03-29","cancha":3,"desde":"14:30","hasta":"15:30","tipo":"del_dia","estado":"confirmado","titular":"Ismael Sauce"},
+    {"id":"T0553","fecha":"2027-03-29","cancha":1,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Joel Benteveo"},
+    {"id":"T0554","fecha":"2027-03-29","cancha":2,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Inés Espinillo"},
+    {"id":"T0555","fecha":"2027-03-29","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Gael Aromo"},
+    {"id":"T0556","fecha":"2027-03-29","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0557","fecha":"2027-03-29","cancha":3,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Ciro Ombú"},
+    {"id":"T0558","fecha":"2027-03-29","cancha":4,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Zoe Algarrobo"},
+    {"id":"T0559","fecha":"2027-03-29","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Hugo Calandria"},
+    {"id":"T0560","fecha":"2027-03-29","cancha":1,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"cancelado","titular":"Patricio Molle"},
+    {"id":"T0561","fecha":"2027-03-29","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Brisa Tala"},
+    {"id":"T0562","fecha":"2027-03-29","cancha":4,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Uriel Guayacán"},
+    {"id":"T0563","fecha":"2027-03-29","cancha":2,"desde":"20:30","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Zenón Ombú"},
+    {"id":"T0564","fecha":"2027-03-29","cancha":1,"desde":"21:00","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Brisa Tala"},
+    {"id":"T0565","fecha":"2027-03-29","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"liberado","titular":"Valentín Tacuara"},
+    {"id":"T0566","fecha":"2027-03-29","cancha":4,"desde":"21:00","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Jazmín Cardenal"},
+    {"id":"T0567","fecha":"2027-03-30","cancha":2,"desde":"08:30","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0568","fecha":"2027-03-30","cancha":4,"desde":"10:30","hasta":"11:30","tipo":"del_dia","estado":"confirmado","titular":"Elías Quebracho"},
+    {"id":"T0569","fecha":"2027-03-30","cancha":4,"desde":"12:00","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Elisa Tero"},
+    {"id":"T0570","fecha":"2027-03-30","cancha":1,"desde":"13:00","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Teo Cardenal"},
+    {"id":"T0571","fecha":"2027-03-30","cancha":1,"desde":"16:30","hasta":"17:30","tipo":"del_dia","estado":"confirmado","titular":"Uriel Guayacán"},
+    {"id":"T0572","fecha":"2027-03-30","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Araucaria con Helena Tero"},
+    {"id":"T0573","fecha":"2027-03-30","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0574","fecha":"2027-03-30","cancha":3,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Abril Benteveo"},
+    {"id":"T0575","fecha":"2027-03-30","cancha":4,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Uriel Guayacán"},
+    {"id":"T0576","fecha":"2027-03-30","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0577","fecha":"2027-03-30","cancha":4,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Helena Tero"},
+    {"id":"T0578","fecha":"2027-03-30","cancha":1,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0579","fecha":"2027-03-30","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Greta Molle"},
+    {"id":"T0580","fecha":"2027-03-30","cancha":2,"desde":"21:00","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Sol Zorzal"},
+    {"id":"T0581","fecha":"2027-03-30","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Bianca Timbó"},
+    {"id":"T0582","fecha":"2027-03-30","cancha":1,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Bruno Ceibo"},
+    {"id":"T0583","fecha":"2027-03-31","cancha":3,"desde":"08:30","hasta":"09:30","tipo":"del_dia","estado":"confirmado","titular":"Bianca Timbó"},
+    {"id":"T0584","fecha":"2027-03-31","cancha":2,"desde":"09:00","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Kevin Timbó"},
+    {"id":"T0585","fecha":"2027-03-31","cancha":4,"desde":"09:00","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Uma Calandria"},
+    {"id":"T0586","fecha":"2027-03-31","cancha":1,"desde":"11:00","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Elías Quebracho"},
+    {"id":"T0587","fecha":"2027-03-31","cancha":3,"desde":"13:00","hasta":"14:30","tipo":"del_dia","estado":"confirmado","titular":"Bianca Timbó"},
+    {"id":"T0588","fecha":"2027-03-31","cancha":2,"desde":"14:00","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Kevin Timbó"},
+    {"id":"T0589","fecha":"2027-03-31","cancha":4,"desde":"15:30","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Renata Quebracho"},
+    {"id":"T0590","fecha":"2027-03-31","cancha":1,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Bianca Timbó"},
+    {"id":"T0591","fecha":"2027-03-31","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Ciro Ombú"},
+    {"id":"T0592","fecha":"2027-03-31","cancha":3,"desde":"17:30","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Yago Ceibo"},
+    {"id":"T0593","fecha":"2027-03-31","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Pehuén, grupo de adultos"},
+    {"id":"T0594","fecha":"2027-03-31","cancha":2,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Benicio Quebracho"},
+    {"id":"T0595","fecha":"2027-03-31","cancha":3,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Ismael Sauce"},
+    {"id":"T0596","fecha":"2027-03-31","cancha":4,"desde":"18:30","hasta":"19:30","tipo":"del_dia","estado":"cancelado","titular":"Fiona Jilguero"},
+    {"id":"T0597","fecha":"2027-03-31","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Xiomara Timbó"},
+    {"id":"T0598","fecha":"2027-03-31","cancha":4,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Olivia Ombú"},
+    {"id":"T0599","fecha":"2027-03-31","cancha":1,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Tania Aromo"},
+    {"id":"T0600","fecha":"2027-03-31","cancha":2,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Adrián Lapacho"},
+    {"id":"T0601","fecha":"2027-03-31","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"liberado","titular":"Inés Espinillo"},
+    {"id":"T0602","fecha":"2027-03-31","cancha":3,"desde":"20:00","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0603","fecha":"2027-03-31","cancha":3,"desde":"21:00","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Ambar Chingolo"},
+    {"id":"T0604","fecha":"2027-03-31","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Ambar Chingolo"},
+    {"id":"T0605","fecha":"2027-03-31","cancha":2,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Ambar Chingolo"},
+    {"id":"T0606","fecha":"2027-04-01","cancha":2,"desde":"09:00","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0607","fecha":"2027-04-01","cancha":3,"desde":"10:00","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Camilo Zorzal"},
+    {"id":"T0608","fecha":"2027-04-01","cancha":2,"desde":"12:00","hasta":"13:00","tipo":"del_dia","estado":"confirmado","titular":"Darío Aromo"},
+    {"id":"T0609","fecha":"2027-04-01","cancha":1,"desde":"12:30","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Wanda Benteveo"},
+    {"id":"T0610","fecha":"2027-04-01","cancha":1,"desde":"15:30","hasta":"16:30","tipo":"del_dia","estado":"confirmado","titular":"Celeste Jilguero"},
+    {"id":"T0611","fecha":"2027-04-01","cancha":2,"desde":"16:00","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0612","fecha":"2027-04-01","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Araucaria con Kevin Timbó"},
+    {"id":"T0613","fecha":"2027-04-01","cancha":3,"desde":"17:30","hasta":"18:30","tipo":"del_dia","estado":"confirmado","titular":"Abril Benteveo"},
+    {"id":"T0614","fecha":"2027-04-01","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Araucaria, grupo de adultos"},
+    {"id":"T0615","fecha":"2027-04-01","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Valentín Tacuara"},
+    {"id":"T0616","fecha":"2027-04-01","cancha":3,"desde":"19:00","hasta":"20:00","tipo":"del_dia","estado":"confirmado","titular":"Axel Hornero"},
+    {"id":"T0617","fecha":"2027-04-01","cancha":1,"desde":"19:30","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Gael Aromo"},
+    {"id":"T0618","fecha":"2027-04-01","cancha":4,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Walter Lapacho"},
+    {"id":"T0619","fecha":"2027-04-01","cancha":2,"desde":"20:00","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Inés Espinillo"},
+    {"id":"T0620","fecha":"2027-04-01","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0621","fecha":"2027-04-01","cancha":1,"desde":"21:00","hasta":"22:00","tipo":"del_dia","estado":"confirmado","titular":"Joel Benteveo"},
+    {"id":"T0622","fecha":"2027-04-01","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Gael Aromo"},
+    {"id":"T0623","fecha":"2027-04-01","cancha":2,"desde":"21:30","hasta":"23:00","tipo":"del_dia","estado":"confirmado","titular":"Celeste Jilguero"},
+    {"id":"T0624","fecha":"2027-04-02","cancha":2,"desde":"10:00","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Helena Tero"},
+    {"id":"T0625","fecha":"2027-04-02","cancha":1,"desde":"10:30","hasta":"12:00","tipo":"del_dia","estado":"confirmado","titular":"Lautaro Algarrobo"},
+    {"id":"T0626","fecha":"2027-04-02","cancha":3,"desde":"10:30","hasta":"11:30","tipo":"del_dia","estado":"confirmado","titular":"Patricio Molle"},
+    {"id":"T0627","fecha":"2027-04-02","cancha":4,"desde":"11:00","hasta":"12:30","tipo":"del_dia","estado":"confirmado","titular":"Helena Tero"},
+    {"id":"T0628","fecha":"2027-04-02","cancha":2,"desde":"13:30","hasta":"14:30","tipo":"del_dia","estado":"confirmado","titular":"Renata Quebracho"},
+    {"id":"T0629","fecha":"2027-04-02","cancha":3,"desde":"15:00","hasta":"16:00","tipo":"del_dia","estado":"confirmado","titular":"Dante Hornero"},
+    {"id":"T0630","fecha":"2027-04-02","cancha":3,"desde":"16:00","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Simón Espinillo"},
+    {"id":"T0631","fecha":"2027-04-02","cancha":1,"desde":"16:30","hasta":"17:30","tipo":"del_dia","estado":"confirmado","titular":"Gael Aromo"},
+    {"id":"T0632","fecha":"2027-04-02","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"clase_particular","estado":"confirmado","titular":"Profe Pehuén con Dante Hornero"},
+    {"id":"T0633","fecha":"2027-04-02","cancha":1,"desde":"18:00","hasta":"19:30","tipo":"clase_grupal","estado":"confirmado","titular":"Profe Pehuén, grupo de adultos"},
+    {"id":"T0634","fecha":"2027-04-02","cancha":3,"desde":"18:00","hasta":"19:00","tipo":"del_dia","estado":"confirmado","titular":"Adrián Lapacho"},
+    {"id":"T0635","fecha":"2027-04-02","cancha":4,"desde":"18:00","hasta":"19:30","tipo":"del_dia","estado":"confirmado","titular":"Flora Espinillo"},
+    {"id":"T0636","fecha":"2027-04-02","cancha":2,"desde":"19:00","hasta":"20:00","tipo":"fijo","estado":"confirmado","titular":"Nina Ceibo"},
+    {"id":"T0637","fecha":"2027-04-02","cancha":1,"desde":"19:30","hasta":"20:30","tipo":"del_dia","estado":"confirmado","titular":"Emma Tala"},
+    {"id":"T0638","fecha":"2027-04-02","cancha":4,"desde":"19:30","hasta":"21:00","tipo":"del_dia","estado":"confirmado","titular":"Uma Calandria"},
+    {"id":"T0639","fecha":"2027-04-02","cancha":3,"desde":"20:00","hasta":"21:30","tipo":"fijo","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0640","fecha":"2027-04-02","cancha":1,"desde":"20:30","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Lautaro Algarrobo"},
+    {"id":"T0641","fecha":"2027-04-02","cancha":2,"desde":"20:30","hasta":"21:30","tipo":"del_dia","estado":"confirmado","titular":"Lautaro Algarrobo"},
+    {"id":"T0642","fecha":"2027-04-02","cancha":4,"desde":"21:00","hasta":"22:30","tipo":"fijo","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0643","fecha":"2027-04-02","cancha":1,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Hugo Calandria"},
+    {"id":"T0644","fecha":"2027-04-02","cancha":2,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Brisa Tala"},
+    {"id":"T0645","fecha":"2027-04-02","cancha":3,"desde":"21:30","hasta":"22:30","tipo":"del_dia","estado":"confirmado","titular":"Gael Aromo"},
+    {"id":"T0646","fecha":"2027-04-03","cancha":1,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Ismael Sauce"},
+    {"id":"T0647","fecha":"2027-04-03","cancha":3,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Delfina Chingolo"},
+    {"id":"T0648","fecha":"2027-04-03","cancha":4,"desde":"08:00","hasta":"09:00","tipo":"del_dia","estado":"confirmado","titular":"Wanda Benteveo"},
+    {"id":"T0649","fecha":"2027-04-03","cancha":1,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Drop vs Passing"},
+    {"id":"T0650","fecha":"2027-04-03","cancha":2,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Drop vs Passing"},
+    {"id":"T0651","fecha":"2027-04-03","cancha":3,"desde":"09:00","hasta":"10:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Drop vs Passing"},
+    {"id":"T0652","fecha":"2027-04-03","cancha":4,"desde":"09:00","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Benicio Quebracho"},
+    {"id":"T0653","fecha":"2027-04-03","cancha":4,"desde":"10:00","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Abril Benteveo"},
+    {"id":"T0654","fecha":"2027-04-03","cancha":1,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Globo vs Revés"},
+    {"id":"T0655","fecha":"2027-04-03","cancha":2,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Globo vs Revés"},
+    {"id":"T0656","fecha":"2027-04-03","cancha":3,"desde":"10:30","hasta":"12:00","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Globo vs Revés"},
+    {"id":"T0657","fecha":"2027-04-03","cancha":4,"desde":"11:00","hasta":"12:30","tipo":"del_dia","estado":"confirmado","titular":"Greta Molle"},
+    {"id":"T0658","fecha":"2027-04-03","cancha":1,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Volea vs Slice"},
+    {"id":"T0659","fecha":"2027-04-03","cancha":2,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Volea vs Slice"},
+    {"id":"T0660","fecha":"2027-04-03","cancha":3,"desde":"12:00","hasta":"13:30","tipo":"liga","estado":"confirmado","titular":"Caballeros A: Volea vs Slice"},
+    {"id":"T0661","fecha":"2027-04-03","cancha":1,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Drop vs Passing"},
+    {"id":"T0662","fecha":"2027-04-03","cancha":2,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Drop vs Passing"},
+    {"id":"T0663","fecha":"2027-04-03","cancha":3,"desde":"13:30","hasta":"15:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Drop vs Passing"},
+    {"id":"T0664","fecha":"2027-04-03","cancha":1,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Globo vs Revés"},
+    {"id":"T0665","fecha":"2027-04-03","cancha":2,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Globo vs Revés"},
+    {"id":"T0666","fecha":"2027-04-03","cancha":3,"desde":"15:00","hasta":"16:30","tipo":"liga","estado":"confirmado","titular":"Damas A: Globo vs Revés"},
+    {"id":"T0667","fecha":"2027-04-03","cancha":1,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Volea vs Slice"},
+    {"id":"T0668","fecha":"2027-04-03","cancha":2,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Volea vs Slice"},
+    {"id":"T0669","fecha":"2027-04-03","cancha":3,"desde":"16:30","hasta":"18:00","tipo":"liga","estado":"confirmado","titular":"Damas A: Volea vs Slice"},
+    {"id":"T0670","fecha":"2027-04-03","cancha":4,"desde":"17:00","hasta":"18:00","tipo":"del_dia","estado":"confirmado","titular":"Axel Hornero"},
+    {"id":"T0671","fecha":"2027-04-04","cancha":2,"desde":"08:00","hasta":"09:30","tipo":"del_dia","estado":"confirmado","titular":"Olivia Ombú"},
+    {"id":"T0672","fecha":"2027-04-04","cancha":3,"desde":"09:00","hasta":"10:00","tipo":"del_dia","estado":"confirmado","titular":"Greta Molle"},
+    {"id":"T0673","fecha":"2027-04-04","cancha":1,"desde":"10:00","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Fiona Jilguero"},
+    {"id":"T0674","fecha":"2027-04-04","cancha":3,"desde":"10:00","hasta":"11:00","tipo":"del_dia","estado":"confirmado","titular":"Violeta Sauce"},
+    {"id":"T0675","fecha":"2027-04-04","cancha":1,"desde":"11:00","hasta":"12:30","tipo":"del_dia","estado":"confirmado","titular":"Brisa Tala"},
+    {"id":"T0676","fecha":"2027-04-04","cancha":2,"desde":"11:30","hasta":"12:30","tipo":"del_dia","estado":"confirmado","titular":"Patricio Molle"},
+    {"id":"T0677","fecha":"2027-04-04","cancha":3,"desde":"11:30","hasta":"12:30","tipo":"del_dia","estado":"confirmado","titular":"Ciro Ombú"},
+    {"id":"T0678","fecha":"2027-04-04","cancha":1,"desde":"12:30","hasta":"14:00","tipo":"del_dia","estado":"confirmado","titular":"Olivia Ombú"},
+    {"id":"T0679","fecha":"2027-04-04","cancha":3,"desde":"12:30","hasta":"13:30","tipo":"del_dia","estado":"confirmado","titular":"Bianca Timbó"},
+    {"id":"T0680","fecha":"2027-04-04","cancha":3,"desde":"14:00","hasta":"15:00","tipo":"del_dia","estado":"confirmado","titular":"Mora Lapacho"},
+    {"id":"T0681","fecha":"2027-04-04","cancha":4,"desde":"14:00","hasta":"15:30","tipo":"del_dia","estado":"confirmado","titular":"Joel Benteveo"},
+    {"id":"T0682","fecha":"2027-04-04","cancha":1,"desde":"16:00","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Nina Ceibo"},
+    {"id":"T0683","fecha":"2027-04-04","cancha":3,"desde":"16:00","hasta":"17:00","tipo":"del_dia","estado":"confirmado","titular":"Yago Ceibo"}
+  ]
+}
